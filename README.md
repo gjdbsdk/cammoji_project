@@ -133,7 +133,7 @@
 
 ```
 # 1) 저장소 클론 (Clone Repository)
-git clone [https://github.com/Kim-yebin/cammoji_project.git](https://github.com/Kim-yebin/cammoji_project.git)
+git clone [https://github.com/gjdbsdk/cammoji_project.git](https://github.com/gjdbsdk/cammoji_project.git)
 cd cammoji_project
 
 # 2) Node 패키지 설치 (루트 및 프론트엔드)
