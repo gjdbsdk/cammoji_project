@@ -122,36 +122,93 @@ export default function App() {
   const [classes, setClasses] = useState<string[]>([]);
   const [emojis, setEmojis] = useState<string[]>([]);
   const [logs, setLogs] = useState<LogEntry[]>([]);
+  const [videos, setVideos] = useState<string[]>([]);
+  const [selectedSource, setSelectedSource] = useState<string>("0");
+  const [useStabilizer, setUseStabilizer] = useState<boolean>(true);
+  const [streamKey, setStreamKey] = useState<number>(0);
   const lastKeyRef = useRef("");
 
   useEffect(() => {
-    const ws = new WebSocket("ws://127.0.0.1:8000/ws");
+    let ws: WebSocket | null = null;
+    let reconnectTimer: number | undefined;
+    let isUnmounted = false;
 
-    ws.onopen = () => setIsConnected(true);
-    ws.onclose = () => setIsConnected(false);
-
-    ws.onmessage = (event) => {
-      const data: DetectionPayload = JSON.parse(event.data);
-      const incomingClasses = data.classes || [];
-      const incomingEmojis = data.emojis || [];
-
-      setClasses(incomingClasses);
-      setEmojis(incomingEmojis);
-
-      const currentKey = incomingClasses.slice().sort().join(",");
-      if (incomingClasses.length > 0 && currentKey !== lastKeyRef.current) {
-        lastKeyRef.current = currentKey;
-        const newLog: LogEntry = {
-          id: Date.now(),
-          emojis: incomingEmojis,
-          time: new Date().toLocaleTimeString(),
-        };
-        setLogs((prev) => [newLog, ...prev.slice(0, 19)]);
-      }
+    const fetchVideos = () => {
+      fetch("http://127.0.0.1:8000/api/videos")
+        .then((res) => res.json())
+        .then((data) => setVideos(data.videos || []))
+        .catch(() => {});
     };
 
-    return () => ws.close();
+    const connect = () => {
+      if (isUnmounted) return;
+      ws = new WebSocket("ws://127.0.0.1:8000/ws");
+
+      ws.onopen = () => {
+        if (isUnmounted) return;
+        setIsConnected(true);
+        setStreamKey((prev) => prev + 1); // 백엔드 준비 시 영상 스트림 트리거
+        fetchVideos(); // 백엔드 준비된 직후 videos/ 목록 재조회
+      };
+
+      ws.onclose = () => {
+        if (isUnmounted) return;
+        setIsConnected(false);
+        reconnectTimer = window.setTimeout(connect, 1000); // 1초 간격 자동 재연결
+      };
+
+      ws.onerror = () => {
+        ws?.close();
+      };
+
+      ws.onmessage = (event) => {
+        const data: DetectionPayload = JSON.parse(event.data);
+        const incomingClasses = data.classes || [];
+        const incomingEmojis = data.emojis || [];
+
+        setClasses(incomingClasses);
+        setEmojis(incomingEmojis);
+
+        const currentKey = incomingClasses.slice().sort().join(",");
+        if (incomingClasses.length > 0 && currentKey !== lastKeyRef.current) {
+          lastKeyRef.current = currentKey;
+          const newLog: LogEntry = {
+            id: Date.now(),
+            emojis: incomingEmojis,
+            time: new Date().toLocaleTimeString(),
+          };
+          setLogs((prev) => [newLog, ...prev.slice(0, 19)]);
+        }
+      };
+    };
+
+    connect();
+
+    return () => {
+      isUnmounted = true;
+      if (reconnectTimer) clearTimeout(reconnectTimer);
+      ws?.close();
+    };
   }, []);
+
+  const handleSourceChange = async (source: string) => {
+    setSelectedSource(source);
+    await fetch("http://127.0.0.1:8000/api/config", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ source }),
+    });
+  };
+
+  const handleToggleStabilizer = async () => {
+    const next = !useStabilizer;
+    setUseStabilizer(next);
+    await fetch("http://127.0.0.1:8000/api/config", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ use_stabilizer: next }),
+    });
+  };
 
   const renderStage = () => {
     if (classes.length === 0) {
@@ -268,6 +325,48 @@ export default function App() {
       </header>
 
       <main className="container">
+        <div className="video-card">
+          <div className="video-controls">
+            <select
+              className="source-select"
+              value={selectedSource}
+              onChange={(e) => handleSourceChange(e.target.value)}
+            >
+              <option value="0">📷 실시간 웹캠 (0)</option>
+              {videos.map((v) => (
+                <option key={v} value={v}>
+                  🎬 {v.split("/").pop()}
+                </option>
+              ))}
+            </select>
+
+            <button
+              className={`toggle-btn ${useStabilizer ? "on" : "off"}`}
+              onClick={handleToggleStabilizer}
+            >
+              {useStabilizer ? "🛡️ 다수결 안정화 ON" : "⚡ 단일 프레임 (OFF)"}
+            </button>
+          </div>
+
+          <div className="video-wrapper">
+            {isConnected ? (
+              <img
+                key={streamKey}
+                src={`http://127.0.0.1:8000/video_feed?t=${streamKey}`}
+                alt="Cammoji Video Feed"
+                className="video-stream"
+                onError={() => {
+                  setTimeout(() => setStreamKey((prev) => prev + 1), 1000);
+                }}
+              />
+            ) : (
+              <span className="empty-text">
+                ⏳ 백엔드 및 카메라 연결을 기다리는 중...
+              </span>
+            )}
+          </div>
+        </div>
+
         <div className="stage-card">
           <div className="stage-title">Cammoji Live Scene</div>
           <div className="avatar-scene">{stage.content}</div>
