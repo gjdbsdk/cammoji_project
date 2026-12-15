@@ -5,6 +5,11 @@
   line-height: 1.5;
   font-weight: 400;
   color-scheme: dark;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 24px 32px;
+  box-sizing: border-box;
 }
 
 *,
