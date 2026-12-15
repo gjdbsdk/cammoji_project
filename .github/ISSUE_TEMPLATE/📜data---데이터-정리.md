@@ -2,17 +2,8 @@
 name: "\U0001F4DCData - 데이터 정리"
 about: 정적 로그, 파일 추가 시 해당 이슈템플릿을 사용해주세요.
 title: "\U0001F4DCData - "
-labels: ''
+labels: "\U0001F4DCData"
 assignees: gjdbsdk
-
----
-
----
-name: "📜Data - 데이터 정리"
-about: 정적 로그, 파일 추가 시 해당 이슈템플릿을 사용해주세요.
-title: "📜Data -  "
-labels: "📜 Data "
-assignees: ''
 
 ---
 
