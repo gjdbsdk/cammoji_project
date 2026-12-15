@@ -1,0 +1,900 @@
+frame_idx,elapsed_sec,timestamp,classes,confidences
+0,0.000,11:38:04.668,cell phone;person;traffic light,0.9252;0.8846;0.5315
+1,0.033,11:38:07.178,cell phone;person,0.9277;0.8847
+2,0.067,11:38:07.284,cell phone;person,0.9242;0.8826
+3,0.100,11:38:07.335,cell phone;person,0.9256;0.8798
+4,0.134,11:38:07.384,cell phone;person;traffic light,0.9187;0.8795;0.5020
+5,0.167,11:38:07.434,cell phone;person,0.9216;0.8773
+6,0.201,11:38:07.483,cell phone;person;traffic light,0.9205;0.8783;0.5414
+7,0.234,11:38:07.529,cell phone;person;traffic light,0.9273;0.8804;0.4777
+8,0.268,11:38:07.576,cell phone;person,0.9284;0.8821
+9,0.301,11:38:07.622,cell phone;person,0.9260;0.8853
+10,0.334,11:38:07.669,cell phone;person,0.9309;0.8836
+11,0.368,11:38:07.714,cell phone;person,0.9244;0.8838
+12,0.401,11:38:07.754,cell phone;person;traffic light,0.9231;0.8832;0.4583
+13,0.435,11:38:07.796,cell phone;person;traffic light,0.9282;0.8879;0.5216
+14,0.468,11:38:07.840,cell phone;person,0.9336;0.8856
+15,0.502,11:38:07.883,cell phone;person;traffic light,0.9166;0.8870;0.5380
+16,0.535,11:38:07.927,cell phone;person;traffic light,0.9220;0.8804;0.5062
+17,0.569,11:38:07.993,cell phone;person;traffic light,0.9216;0.8859;0.5101
+18,0.602,11:38:08.063,cell phone;person;traffic light,0.9245;0.8877;0.5195
+19,0.635,11:38:08.128,cell phone;person,0.9242;0.8846
+20,0.669,11:38:08.178,cell phone;person,0.9249;0.8809
+21,0.702,11:38:08.225,cell phone;person,0.9305;0.8840
+22,0.736,11:38:08.271,cell phone;person;traffic light,0.9207;0.8858;0.4670
+23,0.769,11:38:08.321,cell phone;person;traffic light,0.9096;0.8887;0.5022
+24,0.803,11:38:08.366,cell phone;person;traffic light,0.9180;0.8852;0.5336
+25,0.836,11:38:08.409,cell phone;person,0.9207;0.8798
+26,0.870,11:38:08.460,cell phone;person;traffic light,0.9228;0.8833;0.5394
+27,0.903,11:38:08.503,cell phone;person,0.9144;0.8843
+28,0.937,11:38:08.546,cell phone;person,0.9251;0.8799
+29,0.970,11:38:08.588,cell phone;person,0.9286;0.8873
+30,1.003,11:38:08.632,cell phone;person;traffic light,0.9211;0.8889;0.5209
+31,1.037,11:38:08.678,cell phone;person;traffic light,0.9233;0.8723;0.4818
+32,1.070,11:38:08.732,cell phone;person;traffic light,0.9271;0.8813;0.5873
+33,1.104,11:38:08.779,cell phone;person;traffic light,0.9251;0.8761;0.5476
+34,1.137,11:38:08.826,cell phone;person;traffic light,0.9220;0.8798;0.5687
+35,1.171,11:38:08.877,cell phone;person;traffic light,0.9192;0.8778;0.4926
+36,1.204,11:38:08.925,cell phone;person;traffic light,0.9212;0.8806;0.5083
+37,1.238,11:38:08.978,cell phone;person;traffic light,0.9255;0.8817;0.5496
+38,1.271,11:38:09.033,cell phone;person,0.9229;0.8870
+39,1.304,11:38:09.083,cell phone;person;traffic light,0.9234;0.8889;0.5120
+40,1.338,11:38:09.135,cell phone;person;traffic light,0.9209;0.8885;0.5702
+41,1.371,11:38:09.187,cell phone;person;traffic light,0.9192;0.8895;0.4877
+42,1.405,11:38:09.238,cell phone;person;traffic light,0.9167;0.8751;0.5807
+43,1.438,11:38:09.291,cell phone;person;traffic light,0.9370;0.8823;0.4846
+44,1.472,11:38:09.332,cell phone;person;traffic light,0.9164;0.8889;0.5192
+45,1.505,11:38:09.374,cell phone;person;traffic light,0.9194;0.8865;0.5453
+46,1.539,11:38:09.428,cell phone;person;traffic light,0.9216;0.8843;0.5736
+47,1.572,11:38:09.510,cell phone;person,0.9206;0.8848
+48,1.605,11:38:09.551,cell phone;person;traffic light,0.9155;0.8836;0.5650
+49,1.639,11:38:09.590,cell phone;person;traffic light,0.9201;0.8791;0.6047
+50,1.672,11:38:09.654,cell phone;person;traffic light,0.9201;0.8783;0.6385
+51,1.706,11:38:09.723,cell phone;person,0.9286;0.8802
+52,1.739,11:38:09.785,cell phone;person;traffic light,0.9156;0.8800;0.5076
+53,1.773,11:38:09.834,cell phone;person;traffic light,0.9197;0.8793;0.5018
+54,1.806,11:38:09.879,cell phone;person;traffic light,0.9129;0.8816;0.5820
+55,1.840,11:38:09.926,cell phone;person,0.9247;0.8885
+56,1.873,11:38:09.979,cell phone;person,0.9245;0.8889
+57,1.906,11:38:10.036,cell phone;person,0.9217;0.8859
+58,1.940,11:38:10.082,cell phone;person,0.9160;0.8810
+59,1.973,11:38:10.130,cell phone;person;traffic light,0.9210;0.8878;0.4656
+60,2.007,11:38:10.172,cell phone;person;traffic light,0.9186;0.8797;0.5886
+61,2.040,11:38:10.215,cell phone;person,0.9145;0.8803
+62,2.074,11:38:10.258,cell phone;person;traffic light,0.9084;0.8890;0.5104
+63,2.107,11:38:10.303,cell phone;person,0.9124;0.8818
+64,2.141,11:38:10.357,cell phone;person,0.9184;0.8816
+65,2.174,11:38:10.419,cell phone;person;traffic light,0.9181;0.8817;0.5556
+66,2.207,11:38:10.471,cell phone;person;traffic light,0.9145;0.8818;0.5166
+67,2.241,11:38:10.527,cell phone;person;traffic light,0.9138;0.8868;0.5628
+68,2.274,11:38:10.581,cell phone;person;traffic light,0.9217;0.8853;0.4963
+69,2.308,11:38:10.630,cell phone;person;traffic light,0.9128;0.8818;0.5849
+70,2.341,11:38:10.682,cell phone;person;traffic light,0.9173;0.8849;0.6230
+71,2.375,11:38:10.724,cell phone;person;traffic light,0.9143;0.8796;0.5101
+72,2.408,11:38:10.765,cell phone;person;traffic light,0.9230;0.8822;0.5851
+73,2.442,11:38:10.803,cell phone;person;traffic light,0.9248;0.8766;0.6087
+74,2.475,11:38:10.843,cell phone;person;traffic light,0.9243;0.8765;0.6285
+75,2.508,11:38:10.928,cell phone;person;traffic light,0.9225;0.8753;0.5359
+76,2.542,11:38:10.986,cell phone;person,0.9212;0.8805
+77,2.575,11:38:11.042,cell phone;person,0.9234;0.8819
+78,2.609,11:38:11.089,cell phone;person,0.9234;0.8780
+79,2.642,11:38:11.137,cell phone;person,0.9186;0.8788
+80,2.676,11:38:11.182,cell phone;person;traffic light,0.9158;0.8797;0.5538
+81,2.709,11:38:11.232,cell phone;person;traffic light,0.9207;0.8856;0.5786
+82,2.743,11:38:11.280,cell phone;person;traffic light,0.9098;0.8767;0.5951
+83,2.776,11:38:11.333,cell phone;person;traffic light,0.9116;0.8791;0.5935
+84,2.810,11:38:11.398,cell phone;person;traffic light,0.9097;0.8779;0.5131
+85,2.843,11:38:11.456,cell phone;person,0.9051;0.8760
+86,2.876,11:38:11.518,cell phone;person;traffic light,0.9140;0.8827;0.4859
+87,2.910,11:38:11.561,cell phone;person;traffic light,0.9062;0.8822;0.6192
+88,2.943,11:38:11.605,cell phone;person;traffic light,0.9053;0.8745;0.5886
+89,2.977,11:38:11.656,cell phone;person,0.9090;0.8762
+90,3.010,11:38:11.706,cell phone;person,0.9214;0.8749
+91,3.044,11:38:11.755,cell phone;person;traffic light,0.9099;0.8719;0.4509
+92,3.077,11:38:11.799,cell phone;person,0.9162;0.8762
+93,3.111,11:38:11.840,cell phone;person,0.9225;0.8728
+94,3.144,11:38:11.884,cell phone;person;traffic light,0.9130;0.8812;0.5552
+95,3.177,11:38:11.933,cell phone;person;traffic light,0.9182;0.8849;0.4943
+96,3.211,11:38:11.990,cell phone;person;traffic light,0.9190;0.8787;0.5856
+97,3.244,11:38:12.049,cell phone;person;traffic light,0.9159;0.8884;0.5142
+98,3.278,11:38:12.108,cell phone;person,0.9131;0.8695
+99,3.311,11:38:12.159,cell phone;person;traffic light,0.9085;0.8759;0.4531
+100,3.345,11:38:12.204,cell phone;person;traffic light,0.9103;0.8851;0.4774
+101,3.378,11:38:12.247,cell phone;person;traffic light,0.9160;0.8851;0.5953
+102,3.412,11:38:12.288,cell phone;person;traffic light,0.9135;0.8862;0.4807
+103,3.445,11:38:12.338,cell phone;person;traffic light,0.9177;0.8790;0.4862
+104,3.478,11:38:12.394,cell phone;person,0.9197;0.8799
+105,3.512,11:38:12.453,cell phone;person,0.9148;0.8814
+106,3.545,11:38:12.504,cell phone;person;traffic light,0.9169;0.8766;0.5631
+107,3.579,11:38:12.547,cell phone;person;traffic light,0.9133;0.8784;0.6661
+108,3.612,11:38:12.595,cell phone;person;traffic light,0.9210;0.8791;0.5373
+109,3.646,11:38:12.648,cell phone;person,0.9196;0.8819
+110,3.679,11:38:12.720,cell phone;person,0.9251;0.8832
+111,3.713,11:38:12.781,cell phone;person;traffic light,0.9111;0.8779;0.4598
+112,3.746,11:38:12.838,cell phone;person;traffic light,0.9172;0.8755;0.6405
+113,3.779,11:38:12.884,cell phone;person;traffic light,0.9154;0.8784;0.4933
+114,3.813,11:38:12.940,cell phone;person;traffic light,0.9251;0.8757;0.5510
+115,3.846,11:38:12.992,cell phone;person,0.9204;0.8779
+116,3.880,11:38:13.036,cell phone;person;traffic light,0.9244;0.8757;0.5254
+117,3.913,11:38:13.083,cell phone;person,0.9232;0.8818
+118,3.947,11:38:13.127,cell phone;person,0.9254;0.8741
+119,3.980,11:38:13.171,cell phone;person;traffic light,0.9314;0.8889;0.4535
+120,4.014,11:38:13.225,cell phone;person;traffic light,0.9236;0.8821;0.4845
+121,4.047,11:38:13.269,cell phone;person;traffic light,0.9310;0.8821;0.5893
+122,4.080,11:38:13.311,cell phone;person,0.9250;0.8819
+123,4.114,11:38:13.359,cell phone;person;traffic light,0.9222;0.8807;0.4719
+124,4.147,11:38:13.405,cell phone;person;traffic light,0.9245;0.8882;0.4584
+125,4.181,11:38:13.467,cell phone;person,0.9232;0.8800
+126,4.214,11:38:13.525,cell phone;person,0.9237;0.8796
+127,4.248,11:38:13.582,cell phone;person,0.9248;0.8796
+128,4.281,11:38:13.641,cell phone;person;traffic light,0.9233;0.8796;0.5065
+129,4.315,11:38:13.693,cell phone;person,0.9261;0.8887
+130,4.348,11:38:13.750,cell phone;person,0.9203;0.8814
+131,4.382,11:38:13.797,cell phone;person;traffic light,0.9250;0.8866;0.5267
+132,4.415,11:38:13.843,cell phone;person,0.9239;0.8739
+133,4.448,11:38:13.885,cell phone;person,0.9196;0.8816
+134,4.482,11:38:13.937,cell phone;person,0.9131;0.8816
+135,4.515,11:38:13.989,cell phone;person;traffic light,0.9109;0.8823;0.5756
+136,4.549,11:38:14.041,cell phone;person,0.9259;0.8826
+137,4.582,11:38:14.100,cell phone;person;traffic light,0.9203;0.8864;0.5698
+138,4.616,11:38:14.151,cell phone;person;traffic light,0.9249;0.8798;0.5088
+139,4.649,11:38:14.198,cell phone;person;traffic light,0.9231;0.8841;0.4877
+140,4.683,11:38:14.243,cell phone;person;traffic light,0.9143;0.8796;0.5039
+141,4.716,11:38:14.307,cell phone;person,0.9253;0.8795
+142,4.749,11:38:14.377,cell phone;person;traffic light,0.9231;0.8796;0.4501
+143,4.783,11:38:14.429,cell phone;person;traffic light,0.9205;0.8751;0.6184
+144,4.816,11:38:14.477,cell phone;person,0.9241;0.8810
+145,4.850,11:38:14.538,cell phone;person,0.9199;0.8751
+146,4.883,11:38:14.600,cell phone;person;traffic light,0.9105;0.8767;0.4578
+147,4.917,11:38:14.651,cell phone;person;traffic light,0.9261;0.8760;0.5147
+148,4.950,11:38:14.706,cell phone;person,0.9277;0.8840
+149,4.984,11:38:14.771,cell phone;person,0.9258;0.8817
+150,5.017,11:38:14.836,cell phone;person,0.9283;0.8695
+151,5.050,11:38:14.900,cell phone;person,0.9174;0.8793
+152,5.084,11:38:14.952,cell phone;person,0.9252;0.8795
+153,5.117,11:38:14.993,cell phone;person;traffic light,0.9220;0.8802;0.6031
+154,5.151,11:38:15.040,cell phone;person;traffic light,0.9209;0.8781;0.5393
+155,5.184,11:38:15.083,cell phone;person,0.9270;0.8830
+156,5.218,11:38:15.136,cell phone;person,0.9244;0.8784
+157,5.251,11:38:15.189,cell phone;person,0.9234;0.8805
+158,5.285,11:38:15.247,cell phone;person,0.9248;0.8754
+159,5.318,11:38:15.298,cell phone;person;traffic light,0.9287;0.8801;0.4593
+160,5.351,11:38:15.346,cell phone;person;traffic light,0.9257;0.8768;0.4724
+161,5.385,11:38:15.391,cell phone;person,0.9239;0.8800
+162,5.418,11:38:15.432,cell phone;person;traffic light,0.9293;0.8834;0.5547
+163,5.452,11:38:15.476,cell phone;person,0.9240;0.8792
+164,5.485,11:38:15.526,cell phone;person,0.9271;0.8821
+165,5.519,11:38:15.574,cell phone;person,0.9280;0.8820
+166,5.552,11:38:15.627,cell phone;person;traffic light,0.9197;0.8761;0.4760
+167,5.586,11:38:15.682,cell phone;person,0.9157;0.8815
+168,5.619,11:38:15.738,cell phone;person,0.9229;0.8865
+169,5.652,11:38:15.790,cell phone;person;traffic light,0.9246;0.8812;0.5697
+170,5.686,11:38:15.843,cell phone;person;traffic light,0.9254;0.8867;0.5694
+171,5.719,11:38:15.894,cell phone;person;traffic light,0.9189;0.8858;0.5215
+172,5.753,11:38:15.943,cell phone;person,0.9106;0.8784
+173,5.786,11:38:15.996,cell phone;person;traffic light,0.9182;0.8823;0.4848
+174,5.820,11:38:16.046,cell phone;person,0.9251;0.8852
+175,5.853,11:38:16.094,cell phone;person,0.9165;0.8803
+176,5.887,11:38:16.141,cell phone;person,0.9259;0.8860
+177,5.920,11:38:16.182,cell phone;person;traffic light,0.9274;0.8869;0.5399
+178,5.953,11:38:16.228,cell phone;person;traffic light,0.9156;0.8833;0.4531
+179,5.987,11:38:16.270,cell phone;person,0.9185;0.8866
+180,6.020,11:38:16.315,cell phone;person;traffic light,0.9221;0.8850;0.4782
+181,6.054,11:38:16.360,cell phone;person,0.9127;0.8741
+182,6.087,11:38:16.408,cell phone;person,0.9220;0.8808
+183,6.121,11:38:16.463,cell phone;person;traffic light,0.9234;0.8780;0.4993
+184,6.154,11:38:16.516,cell phone;person;traffic light,0.9181;0.8809;0.4722
+185,6.188,11:38:16.578,cell phone;person,0.9226;0.8855
+186,6.221,11:38:16.622,cell phone;person;traffic light,0.9174;0.8769;0.5246
+187,6.255,11:38:16.669,cell phone;person;traffic light,0.9243;0.8857;0.4528
+188,6.288,11:38:16.711,cell phone;person;traffic light,0.9190;0.8823;0.4824
+189,6.321,11:38:16.751,cell phone;person,0.9224;0.8859
+190,6.355,11:38:16.792,cell phone;person,0.9148;0.8815
+191,6.388,11:38:16.836,cell phone;person,0.9230;0.8877
+192,6.422,11:38:16.876,cell phone;person,0.9105;0.8825
+193,6.455,11:38:16.921,cell phone;person,0.9205;0.8788
+194,6.489,11:38:16.960,cell phone;person;traffic light,0.9194;0.8822;0.5041
+195,6.522,11:38:17.006,cell phone;person,0.9151;0.8813
+196,6.556,11:38:17.050,cell phone;person,0.9129;0.8826
+197,6.589,11:38:17.097,cell phone;person;traffic light,0.9192;0.8797;0.5890
+198,6.622,11:38:17.141,cell phone;person;traffic light,0.9190;0.8864;0.4636
+199,6.656,11:38:17.184,cell phone;person,0.9207;0.8773
+200,6.689,11:38:17.226,cell phone;person;traffic light,0.9126;0.8852;0.5687
+201,6.723,11:38:17.270,cell phone;person;traffic light,0.9127;0.8861;0.4912
+202,6.756,11:38:17.321,cell phone;person;traffic light,0.9101;0.8865;0.5070
+203,6.790,11:38:17.365,cell phone;person;traffic light,0.9129;0.8840;0.5728
+204,6.823,11:38:17.407,cell phone;person,0.9067;0.8895
+205,6.857,11:38:17.449,cell phone;person,0.9073;0.8833
+206,6.890,11:38:17.488,cell phone;person,0.9162;0.8838
+207,6.923,11:38:17.531,cell phone;person,0.9181;0.8840
+208,6.957,11:38:17.577,cell phone;person,0.9198;0.8825
+209,6.990,11:38:17.618,cell phone;person;traffic light,0.9216;0.8869;0.4913
+210,7.024,11:38:17.666,cell phone;person;traffic light,0.9229;0.8885;0.6031
+211,7.057,11:38:17.719,cell phone;person;traffic light,0.9227;0.8729;0.4659
+212,7.091,11:38:17.775,cell phone;person,0.9263;0.8736
+213,7.124,11:38:17.844,cell phone;person;traffic light,0.9199;0.8782;0.5646
+214,7.158,11:38:17.894,cell phone;person;traffic light,0.9235;0.8751;0.4880
+215,7.191,11:38:17.939,cell phone;person;traffic light,0.9188;0.8757;0.5983
+216,7.224,11:38:17.986,cell phone;person;traffic light,0.9145;0.8827;0.5023
+217,7.258,11:38:18.035,cell phone;person;traffic light,0.9116;0.8724;0.5821
+218,7.291,11:38:18.081,cell phone;person;traffic light,0.9115;0.8759;0.5171
+219,7.325,11:38:18.137,cell phone;person,0.9121;0.8691
+220,7.358,11:38:18.192,cell phone;person;traffic light,0.9108;0.8820;0.5547
+221,7.392,11:38:18.239,cell phone;person,0.9162;0.8775
+222,7.425,11:38:18.289,cell phone;person,0.9149;0.8739
+223,7.459,11:38:18.348,cell phone;person;traffic light,0.9215;0.8742;0.5241
+224,7.492,11:38:18.406,cell phone;person;traffic light,0.9214;0.8862;0.4965
+225,7.525,11:38:18.455,cell phone;person,0.9173;0.8796
+226,7.559,11:38:18.503,cell phone;person,0.9198;0.8744
+227,7.592,11:38:18.551,cell phone;person,0.9151;0.8836
+228,7.626,11:38:18.600,cell phone;person,0.9124;0.8729
+229,7.659,11:38:18.697,cell phone;person,0.9117;0.8817
+230,7.693,11:38:18.750,cell phone;person,0.9185;0.8790
+231,7.726,11:38:18.796,cell phone;person;traffic light,0.9219;0.8785;0.5513
+232,7.760,11:38:18.846,cell phone;person,0.9219;0.8783
+233,7.793,11:38:18.891,cell phone;person,0.9161;0.8793
+234,7.827,11:38:18.955,cell phone;person,0.9189;0.8771
+235,7.860,11:38:19.013,cell phone;person;traffic light,0.9186;0.8813;0.5495
+236,7.893,11:38:19.072,cell phone;person;traffic light,0.9134;0.8767;0.4781
+237,7.927,11:38:19.131,cell phone;person;traffic light,0.9182;0.8748;0.5311
+238,7.960,11:38:19.180,cell phone;person;traffic light,0.9165;0.8747;0.5281
+239,7.994,11:38:19.233,cell phone;person,0.9201;0.8753
+240,8.027,11:38:19.280,cell phone;person;traffic light,0.9194;0.8769;0.6215
+241,8.061,11:38:19.326,cell phone;person;traffic light,0.9171;0.8694;0.5764
+242,8.094,11:38:19.369,cell phone;person;traffic light,0.9168;0.8768;0.5919
+243,8.128,11:38:19.414,cell phone;person;traffic light,0.9240;0.8791;0.5234
+244,8.161,11:38:19.458,cell phone;person;traffic light,0.9275;0.8879;0.5568
+245,8.194,11:38:19.499,cell phone;person;traffic light,0.9144;0.8837;0.5779
+246,8.228,11:38:19.538,cell phone;person;traffic light,0.9264;0.8823;0.5464
+247,8.261,11:38:19.580,cell phone;person;traffic light,0.9199;0.8790;0.5763
+248,8.295,11:38:19.623,cell phone;person,0.9212;0.8758
+249,8.328,11:38:19.667,cell phone;person,0.9187;0.8811
+250,8.362,11:38:19.713,cell phone;person;traffic light,0.9234;0.8850;0.4538
+251,8.395,11:38:19.755,cell phone;person,0.9229;0.8864
+252,8.429,11:38:19.798,cell phone;person;traffic light,0.9192;0.8803;0.4774
+253,8.462,11:38:19.843,cell phone;person;traffic light,0.9257;0.8862;0.5273
+254,8.495,11:38:19.886,cell phone;person;traffic light,0.9196;0.8827;0.4519
+255,8.529,11:38:19.927,cell phone;person,0.9183;0.8731
+256,8.562,11:38:19.969,cell phone;person,0.9036;0.8771
+257,8.596,11:38:20.012,cell phone;person;traffic light,0.9161;0.8819;0.5358
+258,8.629,11:38:20.056,cell phone;person;traffic light,0.9079;0.8809;0.5163
+259,8.663,11:38:20.097,cell phone;person;traffic light,0.9235;0.8814;0.4946
+260,8.696,11:38:20.136,cell phone;person;traffic light,0.9117;0.8773;0.5412
+261,8.730,11:38:20.176,cell phone;person;traffic light,0.9179;0.8778;0.5780
+262,8.763,11:38:20.216,cell phone;person;traffic light,0.9257;0.8797;0.5130
+263,8.796,11:38:20.258,cell phone;person;traffic light,0.9109;0.8773;0.5608
+264,8.830,11:38:20.301,cell phone;person;traffic light,0.9211;0.8743;0.5371
+265,8.863,11:38:20.350,cell phone;person,0.9124;0.8790
+266,8.897,11:38:20.397,cell phone;person,0.9154;0.8799
+267,8.930,11:38:20.442,cell phone;person,0.9155;0.8785
+268,8.964,11:38:20.492,cell phone;person,0.9160;0.8795
+269,8.997,11:38:20.541,cell phone;person,0.9146;0.8834
+270,9.031,11:38:20.592,cell phone;person;traffic light,0.9069;0.8769;0.5533
+271,9.064,11:38:20.642,cell phone;person;traffic light,0.9220;0.8833;0.6017
+272,9.097,11:38:20.694,cell phone;person;traffic light,0.9167;0.8726;0.6408
+273,9.131,11:38:20.744,cell phone;person;traffic light,0.9184;0.8787;0.5411
+274,9.164,11:38:20.799,cell phone;person;traffic light,0.9203;0.8793;0.4567
+275,9.198,11:38:20.844,cell phone;person,0.9127;0.8763
+276,9.231,11:38:20.898,cell phone;person;traffic light,0.9083;0.8767;0.4696
+277,9.265,11:38:20.943,cell phone;person;traffic light,0.9168;0.8748;0.5687
+278,9.298,11:38:20.990,cell phone;person;traffic light,0.9100;0.8773;0.4647
+279,9.332,11:38:21.031,cell phone;person;traffic light,0.9151;0.8727;0.4765
+280,9.365,11:38:21.076,cell phone;person;traffic light,0.9169;0.8764;0.5169
+281,9.398,11:38:21.116,cell phone;person,0.9147;0.8777
+282,9.432,11:38:21.155,cell phone;person;traffic light,0.9130;0.8797;0.5002
+283,9.465,11:38:21.198,cell phone;person,0.9156;0.8821
+284,9.499,11:38:21.240,cell phone;person;traffic light,0.9087;0.8829;0.5072
+285,9.532,11:38:21.282,cell phone;person,0.9176;0.8813
+286,9.566,11:38:21.325,cell phone;person;traffic light,0.9059;0.8777;0.4841
+287,9.599,11:38:21.367,cell phone;person,0.9172;0.8812
+288,9.633,11:38:21.409,cell phone;person,0.9110;0.8760
+289,9.666,11:38:21.455,cell phone;person;traffic light,0.9073;0.8776;0.5013
+290,9.700,11:38:21.512,cell phone;person;traffic light,0.9186;0.8826;0.5031
+291,9.733,11:38:21.570,cell phone;person,0.9144;0.8761
+292,9.766,11:38:21.624,cell phone;person,0.9170;0.8844
+293,9.800,11:38:21.670,cell phone;person,0.8971;0.8790
+294,9.833,11:38:21.712,cell phone;person;traffic light,0.9061;0.8774;0.5454
+295,9.867,11:38:21.753,cell phone;person;traffic light,0.9057;0.8748;0.5532
+296,9.900,11:38:21.795,cell phone;person;traffic light,0.9111;0.8821;0.5445
+297,9.934,11:38:21.840,cell phone;person;traffic light,0.9049;0.8764;0.5193
+298,9.967,11:38:21.887,cell phone;person,0.9025;0.8774
+299,10.001,11:38:21.934,cell phone;person;traffic light,0.9075;0.8814;0.4750
+300,10.034,11:38:21.981,cell phone;person;traffic light,0.9063;0.8790;0.4694
+301,10.067,11:38:22.042,cell phone;person;traffic light,0.9092;0.8732;0.5081
+302,10.101,11:38:22.088,cell phone;person;traffic light,0.9034;0.8796;0.5701
+303,10.134,11:38:22.140,cell phone;person,0.9129;0.8782
+304,10.168,11:38:22.190,cell phone;person;traffic light,0.9076;0.8841;0.6088
+305,10.201,11:38:22.240,cell phone;person;traffic light,0.9129;0.8755;0.5712
+306,10.235,11:38:22.291,cell phone;person;traffic light,0.9086;0.8819;0.6186
+307,10.268,11:38:22.343,cell phone;person,0.9078;0.8798
+308,10.302,11:38:22.397,cell phone;person,0.9037;0.8809
+309,10.335,11:38:22.453,cell phone;person,0.9078;0.8799
+310,10.368,11:38:22.504,cell phone;person,0.9103;0.8793
+311,10.402,11:38:22.551,cell phone;person;traffic light,0.9106;0.8802;0.5415
+312,10.435,11:38:22.631,cell phone;person;traffic light,0.9040;0.8825;0.5932
+313,10.469,11:38:22.693,cell phone;person;traffic light,0.9050;0.8815;0.5414
+314,10.502,11:38:22.750,cell phone;person;traffic light,0.9011;0.8790;0.5697
+315,10.536,11:38:22.798,cell phone;person;traffic light,0.9041;0.8778;0.5212
+316,10.569,11:38:22.847,cell phone;person;traffic light,0.9088;0.8796;0.5791
+317,10.603,11:38:22.898,cell phone;person;traffic light,0.9037;0.8742;0.5118
+318,10.636,11:38:22.953,cell phone;person;traffic light,0.9040;0.8811;0.4767
+319,10.669,11:38:22.996,cell phone;person;traffic light,0.9017;0.8751;0.4698
+320,10.703,11:38:23.036,cell phone;person,0.9085;0.8826
+321,10.736,11:38:23.089,cell phone;person;traffic light,0.9159;0.8777;0.5943
+322,10.770,11:38:23.144,cell phone;person;traffic light,0.9135;0.8807;0.5488
+323,10.803,11:38:23.186,cell phone;person,0.9093;0.8816
+324,10.837,11:38:23.229,cell phone;person;traffic light,0.9026;0.8788;0.5157
+325,10.870,11:38:23.272,cell phone;person,0.9003;0.8781
+326,10.904,11:38:23.319,cell phone;person;traffic light,0.9088;0.8765;0.5766
+327,10.937,11:38:23.362,cell phone;person;traffic light,0.9128;0.8760;0.4709
+328,10.970,11:38:23.404,cell phone;person;traffic light,0.9090;0.8780;0.5543
+329,11.004,11:38:23.446,cell phone;person,0.9103;0.8793
+330,11.037,11:38:23.488,cell phone;person;traffic light,0.9082;0.8836;0.5678
+331,11.071,11:38:23.531,cell phone;person;traffic light,0.8977;0.8739;0.6203
+332,11.104,11:38:23.577,cell phone;person;traffic light,0.9086;0.8734;0.5305
+333,11.138,11:38:23.621,cell phone;person,0.9138;0.8742
+334,11.171,11:38:23.664,cell phone;person;traffic light,0.9179;0.8745;0.5583
+335,11.205,11:38:23.712,cell phone;person,0.9110;0.8759
+336,11.238,11:38:23.759,cell phone;person;traffic light,0.9170;0.8755;0.5771
+337,11.272,11:38:23.809,cell phone;person;traffic light,0.9051;0.8797;0.5098
+338,11.305,11:38:23.855,cell phone;person,0.9137;0.8718
+339,11.338,11:38:23.901,cell phone;person;traffic light,0.9158;0.8728;0.5432
+340,11.372,11:38:23.948,cell phone;person;traffic light,0.9236;0.8820;0.5917
+341,11.405,11:38:23.998,cell phone;person;traffic light,0.9215;0.8745;0.5835
+342,11.439,11:38:24.064,cell phone;person,0.9172;0.8785
+343,11.472,11:38:24.114,cell phone;person,0.9174;0.8767
+344,11.506,11:38:24.172,cell phone;person;traffic light,0.9166;0.8760;0.5172
+345,11.539,11:38:24.223,cell phone;person;traffic light,0.9190;0.8766;0.4751
+346,11.573,11:38:24.278,cell phone;person,0.9165;0.8698
+347,11.606,11:38:24.326,cell phone;person,0.9139;0.8702
+348,11.639,11:38:24.373,cell phone;person;traffic light,0.9203;0.8695;0.6198
+349,11.673,11:38:24.419,cell phone;person;traffic light,0.9134;0.8753;0.5574
+350,11.706,11:38:24.463,cell phone;person;traffic light,0.9170;0.8784;0.5686
+351,11.740,11:38:24.508,cell phone;person,0.9080;0.8729
+352,11.773,11:38:24.551,cell phone;person,0.9216;0.8775
+353,11.807,11:38:24.596,cell phone;person,0.9164;0.8725
+354,11.840,11:38:24.642,cell phone;person;traffic light,0.9162;0.8803;0.5907
+355,11.874,11:38:24.691,cell phone;person;traffic light,0.9188;0.8772;0.5554
+356,11.907,11:38:24.742,cell phone;person,0.9202;0.8756
+357,11.940,11:38:24.795,cell phone;person,0.9142;0.8794
+358,11.974,11:38:24.843,cell phone;person,0.9056;0.8789
+359,12.007,11:38:24.889,cell phone;person;traffic light,0.9188;0.8795;0.4929
+360,12.041,11:38:24.934,cell phone;person,0.9165;0.8731
+361,12.074,11:38:24.988,cell phone;person;traffic light,0.9081;0.8771;0.4587
+362,12.108,11:38:25.057,cell phone;person,0.9190;0.8779
+363,12.141,11:38:25.111,cell phone;person,0.9165;0.8816
+364,12.175,11:38:25.158,cell phone;person;traffic light,0.9222;0.8794;0.5448
+365,12.208,11:38:25.198,cell phone;person,0.9204;0.8868
+366,12.241,11:38:25.241,cell phone;person;traffic light,0.9192;0.8873;0.5294
+367,12.275,11:38:25.287,cell phone;person,0.9099;0.8774
+368,12.308,11:38:25.336,cell phone;person,0.9164;0.8831
+369,12.342,11:38:25.385,cell phone;person;traffic light,0.9123;0.8803;0.4850
+370,12.375,11:38:25.434,cell phone;person,0.9190;0.8832
+371,12.409,11:38:25.489,cell phone;person,0.9161;0.8831
+372,12.442,11:38:25.546,cell phone;person;traffic light,0.9220;0.8827;0.4684
+373,12.476,11:38:25.600,cell phone;person,0.9195;0.8782
+374,12.509,11:38:25.656,cell phone;person;traffic light,0.9085;0.8753;0.4546
+375,12.542,11:38:25.710,cell phone;person,0.9195;0.8808
+376,12.576,11:38:25.760,cell phone;person,0.9131;0.8804
+377,12.609,11:38:25.809,cell phone;person,0.9215;0.8814
+378,12.643,11:38:25.862,cell phone;person,0.9189;0.8772
+379,12.676,11:38:25.923,cell phone;person,0.9153;0.8784
+380,12.710,11:38:25.973,cell phone;person,0.9155;0.8784
+381,12.743,11:38:26.025,cell phone;person;traffic light,0.9198;0.8774;0.4863
+382,12.777,11:38:26.071,cell phone;person,0.9102;0.8744
+383,12.810,11:38:26.123,cell phone;person;traffic light,0.9118;0.8760;0.5798
+384,12.843,11:38:26.166,cell phone;person,0.9020;0.8823
+385,12.877,11:38:26.243,cell phone;person,0.9095;0.8831
+386,12.910,11:38:26.312,cell phone;person,0.9062;0.8842
+387,12.944,11:38:26.366,cell phone;person,0.9166;0.8810
+388,12.977,11:38:26.411,cell phone;person,0.9189;0.8805
+389,13.011,11:38:26.466,cell phone;person;traffic light,0.9061;0.8787;0.5027
+390,13.044,11:38:26.509,cell phone;person,0.9129;0.8796
+391,13.078,11:38:26.546,cell phone;person;traffic light,0.9044;0.8764;0.6078
+392,13.111,11:38:26.587,cell phone;person,0.9114;0.8756
+393,13.145,11:38:26.630,cell phone;person;traffic light,0.9149;0.8761;0.4534
+394,13.178,11:38:26.671,cell phone;person;traffic light,0.9027;0.8760;0.5738
+395,13.211,11:38:26.713,cell phone;person;traffic light,0.9016;0.8786;0.4842
+396,13.245,11:38:26.759,cell phone;person,0.9046;0.8799
+397,13.278,11:38:26.805,cell phone;person;traffic light,0.9139;0.8759;0.4635
+398,13.312,11:38:26.857,cell phone;person;traffic light,0.9049;0.8767;0.5863
+399,13.345,11:38:26.901,cell phone;person;traffic light,0.9095;0.8774;0.5761
+400,13.379,11:38:26.959,cell phone;person;traffic light,0.9113;0.8785;0.6264
+401,13.412,11:38:27.021,cell phone;person;traffic light,0.9138;0.8775;0.6217
+402,13.446,11:38:27.087,cell phone;person;traffic light,0.9066;0.8765;0.4564
+403,13.479,11:38:27.145,cell phone;person;traffic light,0.9142;0.8745;0.5263
+404,13.512,11:38:27.195,cell phone;person;traffic light,0.9132;0.8804;0.5472
+405,13.546,11:38:27.250,cell phone;person;traffic light,0.9071;0.8812;0.4808
+406,13.579,11:38:27.309,cell phone;person;traffic light,0.9085;0.8803;0.5753
+407,13.613,11:38:27.375,cell phone;person;traffic light,0.9086;0.8726;0.5695
+408,13.646,11:38:27.430,cell phone;person;traffic light,0.9173;0.8739;0.5818
+409,13.680,11:38:27.475,cell phone;person;traffic light,0.9098;0.8748;0.5933
+410,13.713,11:38:27.521,cell phone;person;traffic light,0.9199;0.8776;0.6212
+411,13.747,11:38:27.567,cell phone;person,0.9054;0.8742
+412,13.780,11:38:27.612,cell phone;person;traffic light,0.9024;0.8769;0.4878
+413,13.813,11:38:27.658,cell phone;person;traffic light,0.9046;0.8808;0.5539
+414,13.847,11:38:27.710,cell phone;person,0.9128;0.8798
+415,13.880,11:38:27.760,cell phone;person;traffic light,0.9247;0.8814;0.6241
+416,13.914,11:38:27.806,cell phone;person,0.9194;0.8767
+417,13.947,11:38:27.849,cell phone;person;traffic light,0.9045;0.8803;0.4605
+418,13.981,11:38:27.889,cell phone;person;traffic light,0.9087;0.8789;0.5674
+419,14.014,11:38:27.928,cell phone;person;traffic light,0.9104;0.8796;0.5015
+420,14.048,11:38:27.967,cell phone;person,0.9083;0.8817
+421,14.081,11:38:28.010,cell phone;person;traffic light,0.9144;0.8769;0.4733
+422,14.114,11:38:28.051,cell phone;person;traffic light,0.9108;0.8780;0.5311
+423,14.148,11:38:28.093,cell phone;person;traffic light,0.9154;0.8780;0.5437
+424,14.181,11:38:28.135,cell phone;person;traffic light,0.9018;0.8803;0.4831
+425,14.215,11:38:28.181,cell phone;person;traffic light,0.8997;0.8825;0.5436
+426,14.248,11:38:28.224,cell phone;person;traffic light,0.8991;0.8808;0.4857
+427,14.282,11:38:28.270,cell phone;person;traffic light,0.9120;0.8817;0.5010
+428,14.315,11:38:28.332,cell phone;person,0.9084;0.8832
+429,14.349,11:38:28.380,cell phone;person;traffic light,0.9130;0.8822;0.5591
+430,14.382,11:38:28.429,cell phone;person;traffic light,0.9076;0.8827;0.6068
+431,14.415,11:38:28.476,cell phone;person;traffic light,0.9110;0.8791;0.5822
+432,14.449,11:38:28.519,cell phone;person;traffic light,0.9095;0.8747;0.5383
+433,14.482,11:38:28.562,cell phone;person,0.9043;0.8784
+434,14.516,11:38:28.606,cell phone;person,0.9041;0.8750
+435,14.549,11:38:28.646,cell phone;person;traffic light,0.9026;0.8828;0.5972
+436,14.583,11:38:28.687,cell phone;person;traffic light,0.9043;0.8837;0.5738
+437,14.616,11:38:28.731,cell phone;person;traffic light,0.9115;0.8775;0.4960
+438,14.650,11:38:28.771,cell phone;person;traffic light,0.9108;0.8916;0.5938
+439,14.683,11:38:28.819,cell phone;person;traffic light,0.9092;0.8865;0.6028
+440,14.717,11:38:28.887,cell phone;person;traffic light,0.9114;0.8830;0.6236
+441,14.750,11:38:28.950,cell phone;person;traffic light,0.9077;0.8845;0.5755
+442,14.783,11:38:29.006,cell phone;person;traffic light,0.9183;0.8811;0.5101
+443,14.817,11:38:29.047,cell phone;person;traffic light,0.9109;0.8809;0.5971
+444,14.850,11:38:29.100,cell phone;person,0.9150;0.8761
+445,14.884,11:38:29.151,cell phone;person,0.9115;0.8848
+446,14.917,11:38:29.208,cell phone;person,0.9084;0.8822
+447,14.951,11:38:29.265,cell phone;person;traffic light,0.9065;0.8791;0.6257
+448,14.984,11:38:29.313,cell phone;person,0.9039;0.8868
+449,15.018,11:38:29.357,cell phone;person;traffic light,0.9065;0.8803;0.5776
+450,15.051,11:38:29.402,cell phone;person;traffic light,0.9053;0.8758;0.5310
+451,15.084,11:38:29.447,cell phone;person;traffic light,0.9024;0.8733;0.5023
+452,15.118,11:38:29.488,cell phone;person,0.9076;0.8779
+453,15.151,11:38:29.528,cell phone;person,0.9090;0.8762
+454,15.185,11:38:29.573,cell phone;person,0.9080;0.8824
+455,15.218,11:38:29.622,cell phone;person,0.9194;0.8815
+456,15.252,11:38:29.670,cell phone;person,0.9095;0.8827
+457,15.285,11:38:29.729,cell phone;person;traffic light,0.9101;0.8788;0.4910
+458,15.319,11:38:29.785,cell phone;person;traffic light,0.9061;0.8740;0.4777
+459,15.352,11:38:29.831,cell phone;person,0.9034;0.8706
+460,15.385,11:38:29.886,cell phone;person;traffic light,0.9036;0.8789;0.4729
+461,15.419,11:38:29.937,cell phone;person;traffic light,0.9183;0.8773;0.4592
+462,15.452,11:38:29.980,cell phone;person;traffic light,0.9086;0.8811;0.6155
+463,15.486,11:38:30.022,cell phone;person;traffic light,0.9139;0.8812;0.5766
+464,15.519,11:38:30.071,cell phone;person;traffic light,0.9076;0.8725;0.4980
+465,15.553,11:38:30.131,cell phone;person,0.9225;0.8730
+466,15.586,11:38:30.186,cell phone;person;traffic light,0.9125;0.8784;0.5332
+467,15.620,11:38:30.237,cell phone;person,0.9145;0.8796
+468,15.653,11:38:30.290,cell phone;person,0.9143;0.8766
+469,15.686,11:38:30.348,cell phone;person,0.9073;0.8700
+470,15.720,11:38:30.407,cell phone;person,0.9016;0.8725
+471,15.753,11:38:30.456,cell phone;person,0.9135;0.8755
+472,15.787,11:38:30.502,cell phone;person,0.9123;0.8759
+473,15.820,11:38:30.549,cell phone;person,0.9086;0.8770
+474,15.854,11:38:30.593,cell phone;person,0.9012;0.8767
+475,15.887,11:38:30.637,cell phone;person;traffic light,0.9071;0.8782;0.4771
+476,15.921,11:38:30.680,cell phone;person,0.9182;0.8725
+477,15.954,11:38:30.733,cell phone;person,0.9119;0.8687
+478,15.987,11:38:30.791,cell phone;person;traffic light,0.9040;0.8750;0.5350
+479,16.021,11:38:30.851,cell phone;person;traffic light,0.9012;0.8766;0.4608
+480,16.054,11:38:30.913,cell phone;person;traffic light,0.9050;0.8751;0.4529
+481,16.088,11:38:30.970,cell phone;person,0.9095;0.8736
+482,16.121,11:38:31.025,cell phone;person;traffic light,0.9066;0.8760;0.4696
+483,16.155,11:38:31.065,cell phone;person;traffic light,0.9145;0.8759;0.5204
+484,16.188,11:38:31.107,cell phone;person;traffic light,0.9069;0.8778;0.4913
+485,16.222,11:38:31.152,cell phone;person,0.9145;0.8756
+486,16.255,11:38:31.199,cell phone;person;traffic light,0.9087;0.8799;0.5489
+487,16.288,11:38:31.255,cell phone;person;traffic light,0.9081;0.8739;0.5497
+488,16.322,11:38:31.309,cell phone;person;traffic light,0.9119;0.8772;0.6227
+489,16.355,11:38:31.350,cell phone;person;traffic light,0.9117;0.8804;0.4771
+490,16.389,11:38:31.390,cell phone;person;traffic light,0.9070;0.8767;0.5001
+491,16.422,11:38:31.432,cell phone;person;traffic light,0.9065;0.8727;0.5057
+492,16.456,11:38:31.478,cell phone;person;traffic light,0.9072;0.8813;0.5830
+493,16.489,11:38:31.524,cell phone;person;traffic light,0.9057;0.8776;0.5437
+494,16.523,11:38:31.573,cell phone;person;traffic light,0.9078;0.8841;0.5096
+495,16.556,11:38:31.616,cell phone;person;traffic light,0.9075;0.8817;0.5515
+496,16.590,11:38:31.664,cell phone;person;traffic light,0.9098;0.8853;0.5963
+497,16.623,11:38:31.708,cell phone;person;traffic light,0.9024;0.8798;0.4598
+498,16.656,11:38:31.748,cell phone;person;traffic light,0.9136;0.8800;0.5335
+499,16.690,11:38:31.791,cell phone;person;traffic light,0.9086;0.8782;0.5299
+500,16.723,11:38:31.836,cell phone;person,0.9057;0.8786
+501,16.757,11:38:31.889,cell phone;person;traffic light,0.9081;0.8803;0.4851
+502,16.790,11:38:31.934,cell phone;person,0.8982;0.8786
+503,16.824,11:38:31.978,cell phone;person;traffic light,0.8970;0.8802;0.4972
+504,16.857,11:38:32.024,cell phone;person;traffic light,0.9081;0.8827;0.5921
+505,16.891,11:38:32.065,cell phone;person;traffic light,0.8981;0.8799;0.6692
+506,16.924,11:38:32.107,cell phone;person;traffic light,0.9084;0.8763;0.5988
+507,16.957,11:38:32.151,cell phone;person;traffic light,0.9074;0.8778;0.6122
+508,16.991,11:38:32.194,cell phone;person;traffic light,0.9087;0.8794;0.5223
+509,17.024,11:38:32.236,cell phone;person,0.9087;0.8819
+510,17.058,11:38:32.281,cell phone;person,0.9041;0.8749
+511,17.091,11:38:32.331,cell phone;person;traffic light,0.8964;0.8725;0.5225
+512,17.125,11:38:32.381,cell phone;person;traffic light,0.9039;0.8786;0.5389
+513,17.158,11:38:32.426,cell phone;person;traffic light,0.8990;0.8810;0.5157
+514,17.192,11:38:32.472,cell phone;person,0.9059;0.8828
+515,17.225,11:38:32.523,cell phone;person,0.9133;0.8808
+516,17.258,11:38:32.575,cell phone;person;traffic light,0.9029;0.8756;0.5440
+517,17.292,11:38:32.625,cell phone;person;traffic light,0.9023;0.8737;0.5139
+518,17.325,11:38:32.674,cell phone;person;traffic light,0.9140;0.8715;0.5671
+519,17.359,11:38:32.726,cell phone;person,0.9126;0.8763
+520,17.392,11:38:32.774,cell phone;person,0.9120;0.8832
+521,17.426,11:38:32.821,cell phone;person,0.8981;0.8769
+522,17.459,11:38:32.870,cell phone;person,0.9155;0.8767
+523,17.493,11:38:32.912,cell phone;person,0.9029;0.8798
+524,17.526,11:38:32.953,cell phone;person,0.9108;0.8771
+525,17.559,11:38:32.997,cell phone;person,0.9036;0.8831
+526,17.593,11:38:33.040,cell phone;person,0.9135;0.8853
+527,17.626,11:38:33.082,cell phone;person,0.9046;0.8813
+528,17.660,11:38:33.121,cell phone;person,0.9026;0.8785
+529,17.693,11:38:33.165,cell phone;person,0.9071;0.8807
+530,17.727,11:38:33.205,cell phone;person;traffic light,0.9044;0.8781;0.4786
+531,17.760,11:38:33.246,cell phone;person;traffic light,0.9075;0.8801;0.5048
+532,17.794,11:38:33.288,cell phone;person;traffic light,0.9113;0.8760;0.5456
+533,17.827,11:38:33.332,cell phone;person;traffic light,0.8969;0.8848;0.5275
+534,17.860,11:38:33.376,cell phone;person,0.8944;0.8841
+535,17.894,11:38:33.419,cell phone;person;traffic light,0.8978;0.8814;0.5119
+536,17.927,11:38:33.472,cell phone;person;traffic light,0.9077;0.8838;0.5465
+537,17.961,11:38:33.526,cell phone;person;traffic light,0.9065;0.8812;0.5300
+538,17.994,11:38:33.577,cell phone;person,0.9055;0.8828
+539,18.028,11:38:33.624,cell phone;person,0.9121;0.8817
+540,18.061,11:38:33.670,cell phone;person,0.8984;0.8839
+541,18.095,11:38:33.726,cell phone;person;traffic light,0.8932;0.8749;0.5187
+542,18.128,11:38:33.775,cell phone;person;traffic light,0.9091;0.8784;0.4958
+543,18.162,11:38:33.817,cell phone;person;traffic light,0.8996;0.8764;0.4794
+544,18.195,11:38:33.862,cell phone;person;traffic light,0.9060;0.8783;0.4617
+545,18.228,11:38:33.911,cell phone;person;traffic light,0.9045;0.8817;0.5450
+546,18.262,11:38:33.958,cell phone;person;traffic light,0.9049;0.8859;0.5509
+547,18.295,11:38:34.002,cell phone;person;traffic light,0.9055;0.8818;0.5824
+548,18.329,11:38:34.042,cell phone;person;traffic light,0.9022;0.8802;0.4956
+549,18.362,11:38:34.087,cell phone;person,0.9058;0.8762
+550,18.396,11:38:34.131,cell phone;person,0.9078;0.8755
+551,18.429,11:38:34.172,cell phone;person;traffic light,0.8937;0.8733;0.4530
+552,18.463,11:38:34.217,cell phone;person,0.8988;0.8757
+553,18.496,11:38:34.258,cell phone;person;traffic light,0.9110;0.8718;0.5419
+554,18.529,11:38:34.304,cell phone;person;traffic light,0.9007;0.8730;0.6512
+555,18.563,11:38:34.355,cell phone;person;traffic light,0.9098;0.8702;0.5988
+556,18.596,11:38:34.402,cell phone;person,0.9071;0.8713
+557,18.630,11:38:34.450,cell phone;person,0.9068;0.8682
+558,18.663,11:38:34.497,cell phone;person;traffic light,0.9028;0.8725;0.5620
+559,18.697,11:38:34.543,cell phone;person;traffic light,0.9027;0.8823;0.5108
+560,18.730,11:38:34.589,cell phone;person;traffic light,0.9041;0.8782;0.5863
+561,18.764,11:38:34.633,cell phone;person;traffic light,0.9098;0.8732;0.6210
+562,18.797,11:38:34.680,cell phone;person,0.9132;0.8770
+563,18.830,11:38:34.732,cell phone;person;traffic light,0.9071;0.8773;0.4942
+564,18.864,11:38:34.775,cell phone;person;traffic light,0.9095;0.8717;0.5071
+565,18.897,11:38:34.823,cell phone;person;traffic light,0.9219;0.8795;0.4937
+566,18.931,11:38:34.871,cell phone;person;traffic light,0.9212;0.8815;0.5144
+567,18.964,11:38:34.921,cell phone;person;traffic light,0.9020;0.8756;0.5732
+568,18.998,11:38:34.969,cell phone;person;traffic light,0.9200;0.8711;0.5446
+569,19.031,11:38:35.034,cell phone;person,0.9078;0.8776
+570,19.065,11:38:35.080,cell phone;person,0.9221;0.8796
+571,19.098,11:38:35.125,cell phone;person,0.9178;0.8739
+572,19.131,11:38:35.167,cell phone;person;traffic light,0.9126;0.8802;0.5283
+573,19.165,11:38:35.213,cell phone;person;traffic light,0.9129;0.8796;0.5751
+574,19.198,11:38:35.254,cell phone;person,0.9198;0.8782
+575,19.232,11:38:35.296,cell phone;person;traffic light,0.9152;0.8878;0.4605
+576,19.265,11:38:35.340,cell phone;person;traffic light,0.9096;0.8810;0.5774
+577,19.299,11:38:35.385,cell phone;person;traffic light,0.9199;0.8847;0.5138
+578,19.332,11:38:35.430,cell phone;person;traffic light,0.9075;0.8796;0.5796
+579,19.366,11:38:35.477,cell phone;person;traffic light,0.9217;0.8772;0.4589
+580,19.399,11:38:35.523,cell phone;person,0.9188;0.8811
+581,19.432,11:38:35.565,cell phone;person;traffic light,0.9227;0.8809;0.5976
+582,19.466,11:38:35.608,cell phone;person;traffic light,0.9228;0.8817;0.5373
+583,19.499,11:38:35.653,cell phone;person;traffic light,0.9216;0.8767;0.5909
+584,19.533,11:38:35.695,cell phone;person;traffic light,0.9106;0.8759;0.4909
+585,19.566,11:38:35.742,cell phone;person;traffic light,0.9085;0.8789;0.4564
+586,19.600,11:38:35.790,cell phone;person;traffic light,0.8954;0.8779;0.4962
+587,19.633,11:38:35.836,cell phone;person;traffic light,0.9081;0.8712;0.4950
+588,19.667,11:38:35.883,cell phone;person,0.9127;0.8747
+589,19.700,11:38:35.936,cell phone;person;traffic light,0.9151;0.8779;0.5409
+590,19.733,11:38:35.991,cell phone;person;traffic light,0.9012;0.8731;0.6029
+591,19.767,11:38:36.034,cell phone;person;traffic light,0.9156;0.8832;0.5431
+592,19.800,11:38:36.081,cell phone;person,0.9104;0.8718
+593,19.834,11:38:36.130,cell phone;person;traffic light,0.9154;0.8719;0.4984
+594,19.867,11:38:36.184,cell phone;person;traffic light,0.9150;0.8738;0.5789
+595,19.901,11:38:36.249,cell phone;person;traffic light,0.9112;0.8834;0.5621
+596,19.934,11:38:36.315,cell phone;person;traffic light,0.9164;0.8756;0.5372
+597,19.968,11:38:36.358,cell phone;person,0.9091;0.8725
+598,20.001,11:38:36.403,cell phone;person;traffic light,0.9119;0.8736;0.5378
+599,20.035,11:38:36.451,cell phone;person,0.9094;0.8770
+600,20.068,11:38:36.498,cell phone;person;traffic light,0.9262;0.8780;0.5451
+601,20.101,11:38:36.545,cell phone;person;traffic light,0.9180;0.8759;0.6016
+602,20.135,11:38:36.594,cell phone;person,0.9174;0.8792
+603,20.168,11:38:36.637,cell phone;person;traffic light,0.9202;0.8818;0.4876
+604,20.202,11:38:36.683,cell phone;person,0.9175;0.8777
+605,20.235,11:38:36.731,cell phone;person,0.9134;0.8830
+606,20.269,11:38:36.772,cell phone;person,0.9115;0.8825
+607,20.302,11:38:36.813,cell phone;person;traffic light,0.9182;0.8782;0.5184
+608,20.336,11:38:36.853,cell phone;person;traffic light,0.9186;0.8819;0.5532
+609,20.369,11:38:36.892,cell phone;person,0.9040;0.8803
+610,20.402,11:38:36.932,cell phone;person,0.9143;0.8758
+611,20.436,11:38:36.978,cell phone;person,0.9150;0.8780
+612,20.469,11:38:37.019,cell phone;person;traffic light,0.9042;0.8712;0.6432
+613,20.503,11:38:37.067,cell phone;person;traffic light,0.9046;0.8587;0.5396
+614,20.536,11:38:37.120,cell phone;person;traffic light,0.9213;0.8761;0.5462
+615,20.570,11:38:37.176,cell phone;person;traffic light,0.9021;0.8743;0.5465
+616,20.603,11:38:37.225,cell phone;person;traffic light,0.9032;0.8717;0.5634
+617,20.637,11:38:37.280,cell phone;person;traffic light,0.9102;0.8613;0.5435
+618,20.670,11:38:37.324,cell phone;person;traffic light,0.9133;0.8809;0.5625
+619,20.703,11:38:37.372,cell phone;person;traffic light,0.9011;0.8802;0.4922
+620,20.737,11:38:37.500,cell phone;person;traffic light,0.9144;0.8760;0.5956
+621,20.770,11:38:37.572,cell phone;person;traffic light,0.8956;0.8781;0.5597
+622,20.804,11:38:37.620,cell phone;person;traffic light,0.9179;0.8769;0.4846
+623,20.837,11:38:37.666,cell phone;person;traffic light,0.9043;0.8709;0.4836
+624,20.871,11:38:37.709,cell phone;person;traffic light,0.9113;0.8748;0.5552
+625,20.904,11:38:37.750,cell phone;person;traffic light,0.9098;0.8707;0.5562
+626,20.938,11:38:37.804,cell phone;person;traffic light,0.9072;0.8746;0.4744
+627,20.971,11:38:37.863,cell phone;person;traffic light,0.8998;0.8761;0.5884
+628,21.004,11:38:37.923,cell phone;person;traffic light,0.9038;0.8722;0.5063
+629,21.038,11:38:37.982,cell phone;person;traffic light,0.9122;0.8752;0.5320
+630,21.071,11:38:38.046,cell phone;person;traffic light,0.9146;0.8753;0.5950
+631,21.105,11:38:38.104,cell phone;person;traffic light,0.9147;0.8779;0.5448
+632,21.138,11:38:38.151,cell phone;person;traffic light,0.9117;0.8717;0.5264
+633,21.172,11:38:38.203,cell phone;person;traffic light,0.9128;0.8752;0.5605
+634,21.205,11:38:38.250,cell phone;person;traffic light,0.9081;0.8764;0.5401
+635,21.239,11:38:38.339,cell phone;person,0.9085;0.8798
+636,21.272,11:38:38.412,cell phone;person,0.9134;0.8816
+637,21.305,11:38:38.461,cell phone;person,0.9065;0.8820
+638,21.339,11:38:38.508,cell phone;person;traffic light,0.9075;0.8797;0.4728
+639,21.372,11:38:38.571,cell phone;person;traffic light,0.9025;0.8750;0.4953
+640,21.406,11:38:38.623,cell phone;person;traffic light,0.9123;0.8824;0.5759
+641,21.439,11:38:38.683,cell phone;person;traffic light,0.9026;0.8751;0.5769
+642,21.473,11:38:38.739,cell phone;person;traffic light,0.9120;0.8779;0.5942
+643,21.506,11:38:38.785,cell phone;person,0.9137;0.8730
+644,21.540,11:38:38.830,cell phone;person;traffic light,0.9029;0.8822;0.4641
+645,21.573,11:38:38.875,cell phone;person;traffic light,0.9190;0.8750;0.4655
+646,21.607,11:38:38.930,cell phone;person;traffic light,0.9135;0.8738;0.4586
+647,21.640,11:38:38.974,cell phone;person;traffic light,0.9054;0.8741;0.4930
+648,21.673,11:38:39.025,cell phone;person,0.9148;0.8737
+649,21.707,11:38:39.081,cell phone;person;traffic light,0.9100;0.8743;0.5423
+650,21.740,11:38:39.129,cell phone;person;traffic light,0.9047;0.8738;0.4738
+651,21.774,11:38:39.168,cell phone;person;traffic light,0.9080;0.8846;0.5251
+652,21.807,11:38:39.209,cell phone;person,0.9083;0.8826
+653,21.841,11:38:39.253,cell phone;person;traffic light,0.9116;0.8785;0.5055
+654,21.874,11:38:39.294,cell phone;person,0.9085;0.8780
+655,21.908,11:38:39.343,cell phone;person;traffic light,0.9057;0.8758;0.5032
+656,21.941,11:38:39.392,cell phone;person;traffic light,0.9072;0.8809;0.4606
+657,21.974,11:38:39.433,cell phone;person;traffic light,0.9070;0.8826;0.5636
+658,22.008,11:38:39.473,cell phone;person;traffic light,0.9058;0.8741;0.5268
+659,22.041,11:38:39.516,cell phone;person;traffic light,0.9085;0.8755;0.5033
+660,22.075,11:38:39.557,cell phone;person;traffic light,0.9136;0.8783;0.5417
+661,22.108,11:38:39.601,cell phone;person,0.9164;0.8763
+662,22.142,11:38:39.645,cell phone;person;traffic light,0.9150;0.8756;0.4947
+663,22.175,11:38:39.685,cell phone;person,0.9107;0.8800
+664,22.209,11:38:39.726,cell phone;person;traffic light,0.9048;0.8827;0.4585
+665,22.242,11:38:39.767,cell phone;person,0.9072;0.8771
+666,22.275,11:38:39.808,cell phone;person;traffic light,0.9090;0.8796;0.4899
+667,22.309,11:38:39.849,cell phone;person,0.9090;0.8545
+668,22.342,11:38:39.888,cell phone;person;traffic light,0.9069;0.8784;0.5312
+669,22.376,11:38:39.928,cell phone;person,0.9141;0.8796
+670,22.409,11:38:39.970,cell phone;person;traffic light,0.9197;0.8744;0.5796
+671,22.443,11:38:40.013,cell phone;person;traffic light,0.9176;0.8790;0.5389
+672,22.476,11:38:40.055,cell phone;person;traffic light,0.9171;0.8832;0.4880
+673,22.510,11:38:40.101,cell phone;person;traffic light,0.9115;0.8738;0.5193
+674,22.543,11:38:40.147,cell phone;person;traffic light,0.9111;0.8723;0.4537
+675,22.576,11:38:40.190,cell phone;person;traffic light,0.9161;0.8762;0.5097
+676,22.610,11:38:40.233,cell phone;person;traffic light,0.9193;0.8699;0.4607
+677,22.643,11:38:40.277,cell phone;person;traffic light,0.9103;0.8743;0.5226
+678,22.677,11:38:40.317,cell phone;person,0.9182;0.8770
+679,22.710,11:38:40.364,cell phone;person;traffic light,0.9110;0.8775;0.6702
+680,22.744,11:38:40.408,cell phone;person;traffic light,0.9226;0.8746;0.5243
+681,22.777,11:38:40.448,cell phone;person;traffic light,0.9153;0.8759;0.6223
+682,22.811,11:38:40.489,cell phone;person;traffic light,0.9178;0.8762;0.5119
+683,22.844,11:38:40.531,cell phone;person;traffic light,0.9242;0.8759;0.4628
+684,22.877,11:38:40.573,cell phone;person;traffic light,0.9000;0.8723;0.5714
+685,22.911,11:38:40.615,cell phone;person;traffic light,0.9067;0.8740;0.5457
+686,22.944,11:38:40.655,cell phone;person,0.9077;0.8720
+687,22.978,11:38:40.699,cell phone;person;traffic light,0.9143;0.8766;0.4703
+688,23.011,11:38:40.742,cell phone;person;traffic light,0.9086;0.8775;0.6082
+689,23.045,11:38:40.782,cell phone;person;traffic light,0.8954;0.8777;0.5653
+690,23.078,11:38:40.823,cell phone;person;traffic light,0.9142;0.8776;0.5419
+691,23.112,11:38:40.862,cell phone;person;traffic light,0.9083;0.8761;0.6204
+692,23.145,11:38:40.905,cell phone;person;traffic light,0.9143;0.8682;0.5871
+693,23.178,11:38:40.945,cell phone;person;traffic light,0.9161;0.8762;0.5907
+694,23.212,11:38:40.986,cell phone;person;traffic light,0.9216;0.8770;0.5758
+695,23.245,11:38:41.025,cell phone;person;traffic light,0.9220;0.8797;0.5928
+696,23.279,11:38:41.064,cell phone;person;traffic light,0.9221;0.8734;0.5878
+697,23.312,11:38:41.106,cell phone;person;traffic light,0.9165;0.8800;0.6116
+698,23.346,11:38:41.148,cell phone;person;traffic light,0.9238;0.8769;0.4881
+699,23.379,11:38:41.194,cell phone;person,0.9208;0.8759
+700,23.413,11:38:41.237,cell phone;person,0.9170;0.8775
+701,23.446,11:38:41.279,cell phone;person;traffic light,0.9126;0.8796;0.4652
+702,23.480,11:38:41.318,cell phone;person,0.9176;0.8850
+703,23.513,11:38:41.365,cell phone;person;traffic light,0.9131;0.8773;0.5372
+704,23.546,11:38:41.410,cell phone;person;traffic light,0.9102;0.8773;0.5216
+705,23.580,11:38:41.450,cell phone;person;traffic light,0.9207;0.8775;0.5005
+706,23.613,11:38:41.495,cell phone;person;traffic light,0.9198;0.8790;0.4708
+707,23.647,11:38:41.539,cell phone;person;traffic light,0.9019;0.8740;0.5028
+708,23.680,11:38:41.587,cell phone;person,0.9156;0.8780
+709,23.714,11:38:41.635,cell phone;person;traffic light,0.9236;0.8720;0.6239
+710,23.747,11:38:41.687,cell phone;person;traffic light,0.9246;0.8748;0.5424
+711,23.781,11:38:41.742,cell phone;person,0.9228;0.8698
+712,23.814,11:38:41.785,cell phone;person;traffic light,0.9088;0.8676;0.5141
+713,23.847,11:38:41.827,cell phone;person,0.9184;0.8777
+714,23.881,11:38:41.871,cell phone;person,0.9167;0.8775
+715,23.914,11:38:41.914,cell phone;person;traffic light,0.9165;0.8758;0.5927
+716,23.948,11:38:41.955,cell phone;person;traffic light,0.9098;0.8607;0.5688
+717,23.981,11:38:42.001,cell phone;person;traffic light,0.9088;0.8758;0.6145
+718,24.015,11:38:42.046,cell phone;person;traffic light,0.9213;0.8744;0.5382
+719,24.048,11:38:42.098,cell phone;person;traffic light,0.9178;0.8775;0.4824
+720,24.082,11:38:42.146,cell phone;person,0.9201;0.8793
+721,24.115,11:38:42.187,cell phone;person;traffic light,0.9091;0.8757;0.5913
+722,24.148,11:38:42.228,cell phone;person;traffic light,0.9150;0.8794;0.5694
+723,24.182,11:38:42.268,cell phone;person;traffic light,0.9090;0.8748;0.5518
+724,24.215,11:38:42.307,cell phone;person;traffic light,0.9127;0.8765;0.5260
+725,24.249,11:38:42.349,cell phone;person,0.9017;0.8730
+726,24.282,11:38:42.393,cell phone;person,0.9165;0.8705
+727,24.316,11:38:42.432,cell phone;person,0.9076;0.8778
+728,24.349,11:38:42.473,cell phone;person,0.9091;0.8740
+729,24.383,11:38:42.516,cell phone;person,0.9083;0.8682
+730,24.416,11:38:42.559,cell phone;person;traffic light,0.9107;0.8786;0.5258
+731,24.449,11:38:42.602,cell phone;person,0.9088;0.8710
+732,24.483,11:38:42.646,cell phone;person,0.9067;0.8774
+733,24.516,11:38:42.689,cell phone;person,0.9058;0.8770
+734,24.550,11:38:42.732,cell phone;person;traffic light,0.9162;0.8727;0.6168
+735,24.583,11:38:42.779,cell phone;person;traffic light,0.9161;0.8759;0.5530
+736,24.617,11:38:42.827,cell phone;person,0.9126;0.8752
+737,24.650,11:38:42.872,cell phone;person,0.9270;0.8725
+738,24.684,11:38:42.914,cell phone;person;traffic light,0.9123;0.8754;0.5482
+739,24.717,11:38:42.958,cell phone;person;traffic light,0.9048;0.8745;0.5516
+740,24.750,11:38:43.000,cell phone;person,0.9147;0.8685
+741,24.784,11:38:43.041,cell phone;person,0.9168;0.8744
+742,24.817,11:38:43.087,cell phone;person;traffic light,0.9155;0.8754;0.4754
+743,24.851,11:38:43.131,cell phone;person,0.9166;0.8782
+744,24.884,11:38:43.183,cell phone;person,0.9160;0.8765
+745,24.918,11:38:43.235,cell phone;person,0.9078;0.8747
+746,24.951,11:38:43.289,cell phone;person;traffic light,0.9108;0.8771;0.5854
+747,24.985,11:38:43.355,cell phone;person,0.9177;0.8716
+748,25.018,11:38:43.587,cell phone;person,0.9151;0.8597
+749,25.052,11:38:43.674,cell phone;person,0.9177;0.8749
+750,25.085,11:38:43.727,cell phone;person;traffic light,0.9177;0.8763;0.5882
+751,25.118,11:38:43.788,cell phone;person;traffic light,0.9074;0.8786;0.5877
+752,25.152,11:38:43.853,cell phone;person;traffic light,0.9140;0.8794;0.4901
+753,25.185,11:38:43.964,cell phone;person;traffic light,0.9076;0.8758;0.5502
+754,25.219,11:38:44.026,cell phone;person;traffic light,0.9185;0.8780;0.5433
+755,25.252,11:38:44.097,cell phone;person,0.9195;0.8783
+756,25.286,11:38:44.164,cell phone;person;traffic light,0.9076;0.8785;0.4561
+757,25.319,11:38:44.220,cell phone;person,0.9137;0.8783
+758,25.353,11:38:44.278,cell phone;person,0.9140;0.8728
+759,25.386,11:38:44.326,cell phone;person,0.9163;0.8771
+760,25.419,11:38:44.372,cell phone;person,0.9102;0.8754
+761,25.453,11:38:44.416,cell phone;person;traffic light,0.8941;0.8711;0.4551
+762,25.486,11:38:44.464,cell phone;person;traffic light,0.9141;0.8710;0.5648
+763,25.520,11:38:44.529,cell phone;person;traffic light,0.9117;0.8669;0.6053
+764,25.553,11:38:44.585,cell phone;person;traffic light,0.9163;0.8686;0.5664
+765,25.587,11:38:44.632,cell phone;person;traffic light,0.9124;0.8757;0.4761
+766,25.620,11:38:44.681,cell phone;person,0.9111;0.8755
+767,25.654,11:38:44.727,cell phone;person;traffic light,0.9069;0.8775;0.4578
+768,25.687,11:38:44.777,cell phone;person;traffic light,0.9159;0.8752;0.5048
+769,25.720,11:38:44.825,cell phone;person;traffic light,0.9077;0.8728;0.4887
+770,25.754,11:38:44.873,cell phone;person;traffic light,0.9129;0.8735;0.5790
+771,25.787,11:38:44.921,cell phone;person,0.9113;0.8795
+772,25.821,11:38:44.967,cell phone;person;traffic light,0.9115;0.8714;0.4827
+773,25.854,11:38:45.021,cell phone;person,0.9110;0.8723
+774,25.888,11:38:45.067,cell phone;person,0.8966;0.8751
+775,25.921,11:38:45.117,cell phone;person;traffic light,0.9060;0.8736;0.4767
+776,25.955,11:38:45.164,cell phone;person;traffic light,0.9141;0.8716;0.4911
+777,25.988,11:38:45.214,cell phone;person,0.9122;0.8730
+778,26.021,11:38:45.264,cell phone;person,0.9108;0.8614
+779,26.055,11:38:45.316,cell phone;person;traffic light,0.9233;0.8725;0.5819
+780,26.088,11:38:45.366,cell phone;person;traffic light,0.9171;0.8715;0.5888
+781,26.122,11:38:45.417,cell phone;person;traffic light,0.9093;0.8768;0.5470
+782,26.155,11:38:45.473,cell phone;person,0.9137;0.8770
+783,26.189,11:38:45.524,cell phone;person;traffic light,0.9098;0.8753;0.4862
+784,26.222,11:38:45.579,cell phone;person;traffic light,0.9026;0.8734;0.4872
+785,26.256,11:38:45.630,cell phone;person;traffic light,0.9119;0.8757;0.5441
+786,26.289,11:38:45.681,cell phone;person,0.9119;0.8772
+787,26.322,11:38:45.732,cell phone;person,0.9132;0.8749
+788,26.356,11:38:45.786,cell phone;person;traffic light,0.9099;0.8783;0.4747
+789,26.389,11:38:45.840,cell phone;person,0.9247;0.8658
+790,26.423,11:38:45.892,cell phone;person;traffic light,0.9109;0.8731;0.4827
+791,26.456,11:38:45.947,cell phone;person;traffic light,0.9220;0.8757;0.5483
+792,26.490,11:38:45.995,cell phone;person;traffic light,0.9121;0.8769;0.5509
+793,26.523,11:38:46.052,cell phone;person;traffic light,0.9052;0.8762;0.5813
+794,26.557,11:38:46.105,cell phone;person;traffic light,0.9101;0.8835;0.4738
+795,26.590,11:38:46.160,cell phone;person;traffic light,0.9038;0.8764;0.4977
+796,26.623,11:38:46.218,cell phone;person,0.9202;0.8560
+797,26.657,11:38:46.307,cell phone;person,0.9174;0.8727
+798,26.690,11:38:46.381,cell phone;person,0.9116;0.8634
+799,26.724,11:38:46.461,cell phone;person;traffic light,0.9121;0.8703;0.4710
+800,26.757,11:38:46.532,cell phone;person,0.9036;0.8749
+801,26.791,11:38:46.607,cell phone;person;traffic light,0.9106;0.8767;0.5519
+802,26.824,11:38:46.672,cell phone;person;traffic light,0.9107;0.8627;0.5965
+803,26.858,11:38:46.743,cell phone;person;traffic light,0.9041;0.8732;0.4875
+804,26.891,11:38:46.820,cell phone;person;traffic light,0.8953;0.8576;0.6002
+805,26.925,11:38:46.892,cell phone;person;traffic light,0.9165;0.8654;0.4774
+806,26.958,11:38:46.961,cell phone;person;traffic light,0.9133;0.8617;0.5847
+807,26.991,11:38:47.037,cell phone;person;traffic light,0.9245;0.8608;0.4823
+808,27.025,11:38:47.120,cell phone;person;traffic light,0.9211;0.8725;0.5303
+809,27.058,11:38:47.199,cell phone;person,0.9216;0.8756
+810,27.092,11:38:47.264,cell phone;person;traffic light,0.9091;0.8693;0.5126
+811,27.125,11:38:47.320,cell phone;person;traffic light,0.9067;0.8785;0.5450
+812,27.159,11:38:47.374,cell phone;person;traffic light,0.9153;0.8844;0.4611
+813,27.192,11:38:47.426,cell phone;person,0.9061;0.8753
+814,27.226,11:38:47.486,cell phone;person;traffic light,0.9131;0.8718;0.4964
+815,27.259,11:38:47.543,cell phone;person;traffic light,0.9100;0.8763;0.4956
+816,27.292,11:38:47.591,cell phone;person;traffic light,0.9201;0.8804;0.5719
+817,27.326,11:38:47.640,cell phone;person,0.9207;0.8740
+818,27.359,11:38:47.688,cell phone;person,0.9070;0.8743
+819,27.393,11:38:47.738,cell phone;person;traffic light,0.9071;0.8723;0.5323
+820,27.426,11:38:47.790,cell phone;person,0.9122;0.8605
+821,27.460,11:38:47.848,cell phone;person;traffic light,0.9119;0.8707;0.5437
+822,27.493,11:38:47.913,cell phone;person;traffic light,0.9065;0.8697;0.4810
+823,27.527,11:38:47.968,cell phone;person;traffic light,0.9194;0.8699;0.5365
+824,27.560,11:38:48.033,cell phone;person;traffic light,0.9158;0.8505;0.5998
+825,27.593,11:38:48.088,cell phone;person;traffic light,0.9110;0.8728;0.5676
+826,27.627,11:38:48.144,cell phone;person;traffic light,0.9145;0.8737;0.5520
+827,27.660,11:38:48.195,cell phone;person;traffic light,0.9166;0.8769;0.5691
+828,27.694,11:38:48.248,cell phone;person,0.9135;0.8774
+829,27.727,11:38:48.304,cell phone;person;traffic light,0.9114;0.8732;0.5586
+830,27.761,11:38:48.354,cell phone;person,0.9109;0.8697
+831,27.794,11:38:48.403,cell phone;person,0.9000;0.8703
+832,27.828,11:38:48.450,cell phone;person,0.9095;0.8595
+833,27.861,11:38:48.498,cell phone;person,0.9142;0.8746
+834,27.894,11:38:48.547,cell phone;person;traffic light,0.9113;0.8739;0.5185
+835,27.928,11:38:48.594,cell phone;person;traffic light,0.9027;0.8769;0.4975
+836,27.961,11:38:48.639,cell phone;person,0.9110;0.8762
+837,27.995,11:38:48.688,cell phone;person;traffic light,0.9097;0.8743;0.4980
+838,28.028,11:38:48.737,cell phone;person,0.9213;0.8717
+839,28.062,11:38:48.792,cell phone;person,0.9178;0.8738
+840,28.095,11:38:48.841,cell phone;person;traffic light,0.9030;0.8756;0.6456
+841,28.129,11:38:48.888,cell phone;person;traffic light,0.9151;0.8750;0.5440
+842,28.162,11:38:48.932,cell phone;person;traffic light,0.9036;0.8629;0.5022
+843,28.195,11:38:48.978,cell phone;person,0.9127;0.8598
+844,28.229,11:38:49.026,cell phone;person;traffic light,0.9034;0.8766;0.6264
+845,28.262,11:38:49.074,cell phone;person;traffic light,0.9100;0.8679;0.6398
+846,28.296,11:38:49.122,cell phone;person;traffic light,0.9111;0.8729;0.5288
+847,28.329,11:38:49.170,cell phone;person;traffic light,0.9099;0.8642;0.5389
+848,28.363,11:38:49.229,cell phone;person;traffic light,0.9159;0.8738;0.5769
+849,28.396,11:38:49.286,cell phone;person,0.9153;0.8693
+850,28.430,11:38:49.341,cell phone;person;traffic light,0.9204;0.8726;0.5573
+851,28.463,11:38:49.398,cell phone;person;traffic light,0.9101;0.8779;0.5305
+852,28.497,11:38:49.452,cell phone;person;traffic light,0.9210;0.8686;0.5012
+853,28.530,11:38:49.506,cell phone;person;traffic light,0.9170;0.8760;0.4746
+854,28.563,11:38:49.553,cell phone;person,0.9129;0.8786
+855,28.597,11:38:49.601,cell phone;person;traffic light,0.9137;0.8731;0.5036
+856,28.630,11:38:49.650,cell phone;person;traffic light,0.9119;0.8775;0.5143
+857,28.664,11:38:49.700,cell phone;person;traffic light,0.9193;0.8747;0.6029
+858,28.697,11:38:49.755,cell phone;person,0.9057;0.8768
+859,28.731,11:38:49.806,cell phone;person,0.9178;0.8763
+860,28.764,11:38:49.851,cell phone;person,0.9113;0.8753
+861,28.798,11:38:49.902,cell phone;person;traffic light,0.9082;0.8739;0.5223
+862,28.831,11:38:49.950,cell phone;person;traffic light,0.9111;0.8715;0.5352
+863,28.864,11:38:50.000,cell phone;person;traffic light,0.9194;0.8777;0.4827
+864,28.898,11:38:50.046,cell phone;person,0.9145;0.8780
+865,28.931,11:38:50.096,cell phone;person;traffic light,0.9195;0.8597;0.4742
+866,28.965,11:38:50.145,cell phone;person;traffic light,0.9226;0.8749;0.4888
+867,28.998,11:38:50.190,cell phone;person;traffic light,0.9169;0.8787;0.5731
+868,29.032,11:38:50.234,cell phone;person;traffic light,0.9056;0.8743;0.5341
+869,29.065,11:38:50.284,cell phone;person,0.9184;0.8766
+870,29.099,11:38:50.337,cell phone;person;traffic light,0.9105;0.8771;0.6021
+871,29.132,11:38:50.383,cell phone;person;traffic light,0.9094;0.8719;0.5207
+872,29.165,11:38:50.430,cell phone;person;traffic light,0.9115;0.8742;0.6233
+873,29.199,11:38:50.478,cell phone;person;traffic light,0.9163;0.8743;0.5174
+874,29.232,11:38:50.528,cell phone;person;traffic light,0.9122;0.8801;0.5111
+875,29.266,11:38:50.583,cell phone;person;traffic light,0.9131;0.8773;0.4938
+876,29.299,11:38:50.638,cell phone;person,0.9195;0.8772
+877,29.333,11:38:50.685,cell phone;person;traffic light,0.9146;0.8781;0.5975
+878,29.366,11:38:50.731,cell phone;person;traffic light,0.9184;0.8765;0.6332
+879,29.400,11:38:50.779,cell phone;person,0.9162;0.8775
+880,29.433,11:38:50.829,cell phone;person,0.9097;0.8763
+881,29.466,11:38:50.871,cell phone;person,0.9065;0.8729
+882,29.500,11:38:50.916,cell phone;person;traffic light,0.9175;0.8759;0.5737
+883,29.533,11:38:50.957,cell phone;person;traffic light,0.9230;0.8653;0.5366
+884,29.567,11:38:50.998,cell phone;person,0.9185;0.8762
+885,29.600,11:38:51.042,cell phone;person;traffic light,0.9186;0.8768;0.5779
+886,29.634,11:38:51.085,cell phone;person;traffic light,0.9138;0.8724;0.4718
+887,29.667,11:38:51.130,cell phone;person;traffic light,0.9171;0.8817;0.5072
+888,29.701,11:38:51.174,cell phone;person;traffic light,0.9132;0.8758;0.5529
+889,29.734,11:38:51.216,cell phone;person;traffic light,0.9254;0.8800;0.6402
+890,29.767,11:38:51.259,cell phone;person;traffic light,0.9217;0.8725;0.5719
+891,29.801,11:38:51.303,cell phone;person;traffic light,0.9116;0.8725;0.6118
+892,29.834,11:38:51.346,cell phone;person;traffic light,0.9059;0.8648;0.5255
+893,29.868,11:38:51.394,cell phone;person,0.9016;0.8524
+894,29.901,11:38:51.439,cell phone;person;traffic light,0.9108;0.8727;0.5660
+895,29.935,11:38:51.483,cell phone;person;traffic light,0.9129;0.8690;0.4543
+896,29.968,11:38:51.526,cell phone;person;traffic light,0.9224;0.8711;0.5631
+897,30.002,11:38:51.572,cell phone;person;traffic light,0.9258;0.8754;0.5929
+898,30.035,11:38:51.619,cell phone;person;traffic light,0.9261;0.8753;0.6013
