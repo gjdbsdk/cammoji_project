@@ -325,52 +325,54 @@ export default function App() {
       </header>
 
       <main className="container">
-        <div className="video-card">
-          <div className="video-controls">
-            <select
-              className="source-select"
-              value={selectedSource}
-              onChange={(e) => handleSourceChange(e.target.value)}
-            >
-              <option value="0">📷 실시간 웹캠 (0)</option>
-              {videos.map((v) => (
-                <option key={v} value={v}>
-                  🎬 {v.split("/").pop()}
-                </option>
-              ))}
-            </select>
+        <div className="top-row">
+          <div className="video-card">
+            <div className="video-controls">
+              <select
+                className="source-select"
+                value={selectedSource}
+                onChange={(e) => handleSourceChange(e.target.value)}
+              >
+                <option value="0">📷 실시간 웹캠 (0)</option>
+                {videos.map((v) => (
+                  <option key={v} value={v}>
+                    🎬 {v.split("/").pop()}
+                  </option>
+                ))}
+              </select>
 
-            <button
-              className={`toggle-btn ${useStabilizer ? "on" : "off"}`}
-              onClick={handleToggleStabilizer}
-            >
-              {useStabilizer ? "🛡️ 다수결 안정화 ON" : "⚡ 단일 프레임 (OFF)"}
-            </button>
+              <button
+                className={`toggle-btn ${useStabilizer ? "on" : "off"}`}
+                onClick={handleToggleStabilizer}
+              >
+                {useStabilizer ? "🛡️ 다수결 안정화 ON" : "⚡ 단일 프레임 (OFF)"}
+              </button>
+            </div>
+
+            <div className="video-wrapper">
+              {isConnected ? (
+                <img
+                  key={streamKey}
+                  src={`http://127.0.0.1:8000/video_feed?t=${streamKey}`}
+                  alt="Cammoji Video Feed"
+                  className="video-stream"
+                  onError={() => {
+                    setTimeout(() => setStreamKey((prev) => prev + 1), 1000);
+                  }}
+                />
+              ) : (
+                <span className="empty-text">
+                  ⏳ 백엔드 및 카메라 연결을 기다리는 중...
+                </span>
+              )}
+            </div>
           </div>
 
-          <div className="video-wrapper">
-            {isConnected ? (
-              <img
-                key={streamKey}
-                src={`http://127.0.0.1:8000/video_feed?t=${streamKey}`}
-                alt="Cammoji Video Feed"
-                className="video-stream"
-                onError={() => {
-                  setTimeout(() => setStreamKey((prev) => prev + 1), 1000);
-                }}
-              />
-            ) : (
-              <span className="empty-text">
-                ⏳ 백엔드 및 카메라 연결을 기다리는 중...
-              </span>
-            )}
+          <div className="stage-card">
+            <div className="stage-title">Cammoji Live Scene</div>
+            <div className="avatar-scene">{stage.content}</div>
+            <div className="scene-action-text">{stage.desc}</div>
           </div>
-        </div>
-
-        <div className="stage-card">
-          <div className="stage-title">Cammoji Live Scene</div>
-          <div className="avatar-scene">{stage.content}</div>
-          <div className="scene-action-text">{stage.desc}</div>
         </div>
 
         <div className="card">

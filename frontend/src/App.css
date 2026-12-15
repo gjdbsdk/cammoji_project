@@ -1,3 +1,17 @@
+body {
+  display: block;
+  margin: 0;
+  width: 100%;
+}
+
+#root {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 24px 32px;
+  box-sizing: border-box;
+}
+
 .app-header {
   text-align: center;
   margin-bottom: 28px;
@@ -49,13 +63,29 @@
 .container {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 24px;
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.top-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: stretch;
+}
+
+@media (max-width: 900px) {
+  .top-row {
+    grid-template-columns: 1fr;
+  }
 }
 
 .stage-card {
   background: radial-gradient(circle at 50% 30%, #1e293b 0%, #0f172a 100%);
   border-radius: 28px;
-  height: 380px;
+  min-height: 460px;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -96,8 +126,8 @@
 
 .avatar-scene {
   position: relative;
-  width: 240px;
-  height: 240px;
+  width: 280px;
+  height: 280px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -105,7 +135,7 @@
 }
 
 .person-body {
-  font-size: 8.5rem;
+  font-size: 9.5rem;
   line-height: 1;
   z-index: 2;
   position: relative;
@@ -315,10 +345,11 @@
     opacity: 1;
   }
 }
+
 .video-card {
   background: rgba(30, 41, 59, 0.5);
-  border-radius: 24px;
-  padding: 16px;
+  border-radius: 28px;
+  padding: 18px;
   border: 1px solid rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(12px);
   display: flex;
@@ -330,6 +361,7 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 10px;
 }
 
@@ -367,8 +399,10 @@
 }
 
 .video-wrapper {
+  flex: 1;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  min-height: 360px;
+  max-height: 420px;
   background: #020617;
   border-radius: 16px;
   overflow: hidden;
