@@ -122,11 +122,16 @@ async def websocket_endpoint(websocket: WebSocket):
             active_websockets.remove(websocket)
 
 
-async def broadcast_detection(detected_classes: list[str], detected_emojis: list[str]):
+async def broadcast_detection(
+    detected_classes: list[str],
+    detected_emojis: list[str],
+    detected_items: list[dict],
+):
     if active_websockets:
         message = json.dumps({
             "classes": detected_classes,
             "emojis": detected_emojis,
+            "items": detected_items,
         })
         for ws in list(active_websockets):
             try:
@@ -143,9 +148,10 @@ def open_capture(source: str):
 def camera_loop():
     cap = open_capture(state["source"])
     history: deque[set[str]] = deque(maxlen=state["window_n"])
+    last_coords: dict[str, tuple[float, float]] = {}
 
     last_update_time = time.time()
-    UPDATE_INTERVAL = 0.1 
+    UPDATE_INTERVAL = 0.1
 
     print("🚀 캠모지 백엔드 시작 (웹 UI에서 영상과 아바타를 확인하세요)")
 
@@ -154,6 +160,7 @@ def camera_loop():
             cap.release()
             cap = open_capture(state["source"])
             history.clear()
+            last_coords.clear()
             state["source_changed"] = False
 
         if not cap.isOpened():
@@ -165,12 +172,16 @@ def camera_loop():
             if not state["source"].isdigit():
                 cap.set(cv2.CAP_PROP_POS_FRAMES, 0)
                 history.clear()
+                last_coords.clear()
                 continue
             time.sleep(0.05)
             continue
 
+        frame_h, frame_w = frame.shape[:2]
         results = model(frame, conf=0.45, verbose=False)
         raw_classes = set()
+        frame_coords: dict[str, tuple[float, float]] = {}
+        best_conf: dict[str, float] = {}
 
         for result in results:
             for box in result.boxes:
@@ -180,6 +191,12 @@ def camera_loop():
                 raw_classes.add(class_name)
 
                 x1, y1, x2, y2 = map(int, box.xyxy[0])
+                if conf > best_conf.get(class_name, -1.0):
+                    cx = round(((x1 + x2) / 2.0) / frame_w, 4)
+                    cy = round(((y1 + y2) / 2.0) / frame_h, 4)
+                    frame_coords[class_name] = (cx, cy)
+                    best_conf[class_name] = conf
+
                 cv2.rectangle(frame, (x1, y1), (x2, y2), (0, 255, 0), 2)
                 cv2.putText(
                     frame,
@@ -190,6 +207,8 @@ def camera_loop():
                     (0, 255, 0),
                     2,
                 )
+
+        last_coords.update(frame_coords)
 
         history.append(raw_classes)
         if state["use_stabilizer"]:
@@ -207,6 +226,16 @@ def camera_loop():
             list({COCO_EMOJI_MAP.get(cls, "📦") for cls in final_classes})
         )
 
+        final_items = []
+        for cls in final_classes:
+            cx, cy = last_coords.get(cls, (0.5, 0.5))
+            final_items.append({
+                "class_name": cls,
+                "emoji": COCO_EMOJI_MAP.get(cls, "📦"),
+                "x": cx,
+                "y": cy,
+            })
+
         ok, buf = cv2.imencode(".jpg", frame, [int(cv2.IMWRITE_JPEG_QUALITY), 80])
         if ok:
             state["latest_jpeg"] = buf.tobytes()
@@ -215,7 +244,8 @@ def camera_loop():
         if current_time - last_update_time >= UPDATE_INTERVAL:
             if main_loop and main_loop.is_running():
                 asyncio.run_coroutine_threadsafe(
-                    broadcast_detection(final_classes, final_emojis), main_loop
+                    broadcast_detection(final_classes, final_emojis, final_items),
+                    main_loop,
                 )
             last_update_time = current_time
 
