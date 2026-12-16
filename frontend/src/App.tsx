@@ -1,9 +1,23 @@
-import { useEffect, useState, useRef } from "react";
+import {
+  useEffect,
+  useState,
+  useRef,
+  type CSSProperties,
+  type ReactNode,
+} from "react";
 import "./App.css";
+
+interface DetectedItem {
+  class_name: string;
+  emoji: string;
+  x: number;
+  y: number;
+}
 
 interface DetectionPayload {
   classes: string[];
   emojis: string[];
+  items?: DetectedItem[];
 }
 
 interface LogEntry {
@@ -11,6 +25,9 @@ interface LogEntry {
   emojis: string[];
   time: string;
 }
+
+const ITEM_X_OFFSET = -8; // 소품 가로 위치 보정 (% 단위, 음수일수록 왼쪽으로 이동)
+const ITEM_Y_OFFSET = -12; // 소품 세로 위치 보정 (% 단위, 음수일수록 위로 이동)
 
 const EMOJI_MAP: Record<string, string> = {
   person: "👤",
@@ -117,16 +134,62 @@ const PET_ITEMS: Record<string, string> = {
   "potted plant": "🪴",
 };
 
+const clampPercent = (
+  ratio: number,
+  min: number,
+  max: number,
+  mirrorX = false,
+  offset = 0,
+): number => {
+  const pct = (mirrorX ? 1 - ratio : ratio) * 100 + offset;
+  return Math.min(max, Math.max(min, pct));
+};
+
+const getPositionStyle = (
+  x: number,
+  y: number,
+  zIndex: number,
+  mirrorX = false,
+  isPerson = false,
+): CSSProperties => {
+  const left = clampPercent(
+    x,
+    isPerson ? 28 : 12,
+    isPerson ? 72 : 84,
+    mirrorX,
+    isPerson ? 0 : ITEM_X_OFFSET,
+  );
+  const rawTop = isPerson ? y * 100 : y * 100 + ITEM_Y_OFFSET;
+  const top = Math.min(
+    isPerson ? 60 : 76,
+    Math.max(isPerson ? 40 : 14, rawTop),
+  );
+
+  return {
+    position: "absolute",
+    left: `${left}%`,
+    top: `${top}%`,
+    right: "auto",
+    bottom: "auto",
+    transform: "translate(-50%, -50%)",
+    zIndex,
+    transition: "left 0.12s ease-out, top 0.12s ease-out",
+  };
+};
+
 export default function App() {
   const [isConnected, setIsConnected] = useState(false);
   const [classes, setClasses] = useState<string[]>([]);
   const [emojis, setEmojis] = useState<string[]>([]);
+  const [items, setItems] = useState<DetectedItem[]>([]);
   const [logs, setLogs] = useState<LogEntry[]>([]);
   const [videos, setVideos] = useState<string[]>([]);
   const [selectedSource, setSelectedSource] = useState<string>("0");
   const [useStabilizer, setUseStabilizer] = useState<boolean>(true);
   const [streamKey, setStreamKey] = useState<number>(0);
   const lastKeyRef = useRef("");
+
+  const isWebcam = selectedSource === "0";
 
   useEffect(() => {
     let ws: WebSocket | null = null;
@@ -147,14 +210,14 @@ export default function App() {
       ws.onopen = () => {
         if (isUnmounted) return;
         setIsConnected(true);
-        setStreamKey((prev) => prev + 1); // 백엔드 준비 시 영상 스트림 트리거
-        fetchVideos(); // 백엔드 준비된 직후 videos/ 목록 재조회
+        setStreamKey((prev) => prev + 1);
+        fetchVideos();
       };
 
       ws.onclose = () => {
         if (isUnmounted) return;
         setIsConnected(false);
-        reconnectTimer = window.setTimeout(connect, 1000); // 1초 간격 자동 재연결
+        reconnectTimer = window.setTimeout(connect, 1000);
       };
 
       ws.onerror = () => {
@@ -168,6 +231,15 @@ export default function App() {
 
         setClasses(incomingClasses);
         setEmojis(incomingEmojis);
+        setItems(
+          data.items ||
+            incomingClasses.map((cls) => ({
+              class_name: cls,
+              emoji: EMOJI_MAP[cls] || "📦",
+              x: 0.5,
+              y: 0.5,
+            })),
+        );
 
         const currentKey = incomingClasses.slice().sort().join(",");
         if (incomingClasses.length > 0 && currentKey !== lastKeyRef.current) {
@@ -222,15 +294,22 @@ export default function App() {
       };
     }
 
+    const itemMap = new Map<string, DetectedItem>();
+    for (const it of items) {
+      itemMap.set(it.class_name, it);
+    }
+
+    const getCoord = (cls: string) => itemMap.get(cls) || { x: 0.5, y: 0.5 };
+
     if (classes.includes("person")) {
       let backEmoji = "";
       let umbrellaEmoji = "";
-      let petEmoji = "";
-      let laptopEmoji = "";
-      let leftHandEmoji = "";
-      let rightHandEmoji = "";
       const actions: string[] = [];
+      const frontNodes: ReactNode[] = [];
 
+      const personPos = getCoord("person");
+
+      // BACK_ITEMS는 좌표 이동 없이 App.css 고정 위치 유지
       for (const [cls, emoji] of Object.entries(BACK_ITEMS)) {
         if (classes.includes(cls)) {
           backEmoji = emoji;
@@ -244,35 +323,43 @@ export default function App() {
         actions.push("☂️");
       }
 
-      for (const [cls, emoji] of Object.entries(PET_ITEMS)) {
-        if (classes.includes(cls)) {
-          petEmoji = emoji;
-          actions.push(emoji);
-          break;
-        }
-      }
+      for (const cls of classes) {
+        if (cls === "person" || BACK_ITEMS[cls] || cls === "umbrella") continue;
 
-      if (classes.includes("laptop")) {
-        laptopEmoji = "💻";
-        actions.push("💻");
-      }
+        const emoji = EMOJI_MAP[cls] || "📦";
+        const pos = getCoord(cls);
+        actions.push(emoji);
 
-      const heldCandidates = classes.filter(
-        (c) =>
-          c !== "person" &&
-          !BACK_ITEMS[c] &&
-          !PET_ITEMS[c] &&
-          c !== "umbrella" &&
-          c !== "laptop",
-      );
-
-      if (heldCandidates.length > 0) {
-        leftHandEmoji = EMOJI_MAP[heldCandidates[0]] || "📦";
-        actions.push(leftHandEmoji);
-
-        if (heldCandidates.length > 1) {
-          rightHandEmoji = EMOJI_MAP[heldCandidates[1]] || "📦";
-          actions.push(rightHandEmoji);
+        if (cls === "laptop") {
+          frontNodes.push(
+            <div
+              key={cls}
+              className="obj-front-laptop"
+              style={getPositionStyle(pos.x, pos.y, 3, isWebcam)}
+            >
+              {emoji}
+            </div>,
+          );
+        } else if (PET_ITEMS[cls]) {
+          frontNodes.push(
+            <div
+              key={cls}
+              className="obj-side-pet"
+              style={getPositionStyle(pos.x, pos.y, 3, isWebcam)}
+            >
+              {emoji}
+            </div>,
+          );
+        } else {
+          frontNodes.push(
+            <div
+              key={cls}
+              className="obj-front-cup"
+              style={getPositionStyle(pos.x, pos.y, 3, isWebcam)}
+            >
+              {emoji}
+            </div>,
+          );
         }
       }
 
@@ -283,17 +370,19 @@ export default function App() {
             {umbrellaEmoji && (
               <div className="obj-back-umbrella">{umbrellaEmoji}</div>
             )}
-            <div className="person-body">👤</div>
-            {leftHandEmoji && (
-              <div className="obj-front-cup">{leftHandEmoji}</div>
-            )}
-            {rightHandEmoji && (
-              <div className="obj-front-phone">{rightHandEmoji}</div>
-            )}
-            {laptopEmoji && (
-              <div className="obj-front-laptop">{laptopEmoji}</div>
-            )}
-            {petEmoji && <div className="obj-side-pet">{petEmoji}</div>}
+            <div
+              className="person-body"
+              style={getPositionStyle(
+                personPos.x,
+                personPos.y,
+                2,
+                isWebcam,
+                true,
+              )}
+            >
+              👤
+            </div>
+            {frontNodes}
           </>
         ),
         desc:
@@ -301,9 +390,27 @@ export default function App() {
       };
     }
 
-    const itemStr = emojis.slice(0, 3).join(" ");
+    const soloItems = items.slice(0, 3);
     return {
-      content: <div className="solo-item">{itemStr}</div>,
+      content: (
+        <>
+          {soloItems.map((it) =>
+            BACK_ITEMS[it.class_name] ? (
+              <div key={it.class_name} className="obj-back-chair">
+                {it.emoji}
+              </div>
+            ) : (
+              <div
+                key={it.class_name}
+                className="solo-item"
+                style={getPositionStyle(it.x, it.y, 3, isWebcam)}
+              >
+                {it.emoji}
+              </div>
+            ),
+          )}
+        </>
+      ),
       desc: `사물 감지됨 (${emojis.join(" ")})`,
     };
   };
@@ -357,7 +464,10 @@ export default function App() {
                   alt="Cammoji Video Feed"
                   className="video-stream"
                   onError={() => {
-                    setTimeout(() => setStreamKey((prev) => prev + 1), 1000);
+                    window.setTimeout(
+                      () => setStreamKey((prev) => prev + 1),
+                      1000,
+                    );
                   }}
                 />
               ) : (
@@ -370,7 +480,9 @@ export default function App() {
 
           <div className="stage-card">
             <div className="stage-title">Cammoji Live Scene</div>
-            <div className="avatar-scene">{stage.content}</div>
+            <div className="avatar-scene" style={{ position: "relative" }}>
+              {stage.content}
+            </div>
             <div className="scene-action-text">{stage.desc}</div>
           </div>
         </div>
