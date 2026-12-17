@@ -197,15 +197,15 @@ def camera_loop():
                     frame_coords[class_name] = (cx, cy)
                     best_conf[class_name] = conf
 
-                cv2.rectangle(frame, (x1, y1), (x2, y2), (0, 255, 0), 2)
+                cv2.rectangle(frame, (x1, y1), (x2, y2), (0, 255, 0), 3)
                 cv2.putText(
                     frame,
                     f"{class_name} {conf:.2f}",
-                    (x1, max(y1 - 10, 20)),
+                    (x1, max(y1 - 12, 35)),
                     cv2.FONT_HERSHEY_SIMPLEX,
-                    0.6,
-                    (0, 255, 0),
                     2,
+                    (0, 255, 0),
+                    3,
                 )
 
         last_coords.update(frame_coords)
