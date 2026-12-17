@@ -18,10 +18,10 @@ body {
 }
 
 .title {
-  font-size: 2.4rem;
+  font-size: 2.6rem;
   font-weight: 800;
   letter-spacing: -0.02em;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
   -webkit-background-clip: text;
   background-clip: text;
@@ -32,19 +32,19 @@ body {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 0.85rem;
-  font-weight: 500;
+  font-size: 1.2rem;
+  font-weight: 600;
   color: #94a3b8;
   background: rgba(30, 41, 59, 0.6);
   border: 1px solid rgba(51, 65, 85, 0.8);
-  padding: 6px 14px;
+  padding: 10px 20px;
   border-radius: 9999px;
   backdrop-filter: blur(8px);
 }
 
 .status-dot {
-  width: 8px;
-  height: 8px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   background-color: #ef4444;
   box-shadow: 0 0 8px rgba(239, 68, 68, 0.6);
@@ -102,21 +102,21 @@ body {
   position: absolute;
   top: 18px;
   left: 24px;
-  font-size: 0.8rem;
+  font-size: 1.45rem;
   font-weight: 700;
-  color: #64748b;
-  letter-spacing: 0.1em;
+  color: #94a3b8;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
 }
 
 .scene-action-text {
   position: absolute;
   bottom: 20px;
-  font-size: 0.95rem;
-  font-weight: 600;
+  font-size: 1.45rem;
+  font-weight: 700;
   color: #38bdf8;
   background: rgba(15, 23, 42, 0.75);
-  padding: 8px 18px;
+  padding: 12px 26px;
   border-radius: 9999px;
   border: 1px solid rgba(56, 189, 248, 0.3);
   backdrop-filter: blur(8px);
@@ -218,50 +218,50 @@ body {
 .card {
   background: rgba(30, 41, 59, 0.5);
   border-radius: 20px;
-  padding: 22px;
+  padding: 24px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   backdrop-filter: blur(12px);
   box-shadow: 0 8px 24px -6px rgba(0, 0, 0, 0.3);
 }
 
 .card-header {
-  font-size: 0.95rem;
+  font-size: 1.5rem;
   font-weight: 700;
-  color: #cbd5e1;
-  margin-bottom: 14px;
+  color: #e2e8f0;
+  margin-bottom: 16px;
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 
 .detected-badges {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  min-height: 44px;
+  gap: 12px;
+  min-height: 48px;
   align-items: center;
 }
 
 .badge {
   background: rgba(51, 65, 85, 0.7);
-  padding: 8px 16px;
+  padding: 12px 22px;
   border-radius: 9999px;
-  font-size: 1.2rem;
+  font-size: 1.9rem;
   border: 1px solid rgba(255, 255, 255, 0.08);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
   animation: popIn 0.2s ease-out;
 }
 
 .empty-text {
-  color: #64748b;
-  font-size: 0.9rem;
+  color: #94a3b8;
+  font-size: 1.25rem;
 }
 
 .log-box {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-  max-height: 200px;
+  gap: 10px;
+  max-height: 220px;
   overflow-y: auto;
   padding-right: 4px;
 }
@@ -277,9 +277,9 @@ body {
 
 .log-item {
   background: rgba(15, 23, 42, 0.6);
-  padding: 12px 16px;
+  padding: 12px 18px;
   border-radius: 12px;
-  font-size: 1.05rem;
+  font-size: 1.5rem;
   color: #e2e8f0;
   display: flex;
   justify-content: space-between;
@@ -289,9 +289,9 @@ body {
 }
 
 .log-time {
-  color: #64748b;
-  font-size: 0.8rem;
-  font-weight: 500;
+  color: #94a3b8;
+  font-size: 1.25rem;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 
@@ -349,12 +349,12 @@ body {
 .video-card {
   background: rgba(30, 41, 59, 0.5);
   border-radius: 28px;
-  padding: 18px;
+  padding: 20px;
   border: 1px solid rgba(255, 255, 255, 0.08);
   backdrop-filter: blur(12px);
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 14px;
 }
 
 .video-controls {
@@ -362,7 +362,8 @@ body {
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
+  margin-bottom: 12px;
 }
 
 .source-select {
@@ -370,17 +371,18 @@ body {
   color: #e2e8f0;
   border: 1px solid rgba(255, 255, 255, 0.15);
   border-radius: 10px;
-  padding: 8px 12px;
-  font-size: 0.85rem;
+  padding: 12px 18px;
+  font-size: 1.2rem;
+  font-weight: 700;
   outline: none;
   cursor: pointer;
 }
 
 .toggle-btn {
-  padding: 8px 14px;
+  padding: 12px 18px;
   border-radius: 10px;
-  font-size: 0.85rem;
-  font-weight: 600;
+  font-size: 1.2rem;
+  font-weight: 700;
   border: 1px solid transparent;
   cursor: pointer;
   transition: all 0.2s ease;
